@@ -1,0 +1,7 @@
+variant,suite,n_pairs,true_order_acc,swapped_acc,drop,mcnemar_p
+SmolVLM-2B,action,139,0.4676,0.4748,-0.0072,1.0
+Qwen3-VL-4B,action,139,0.5755,0.5468,0.0288,0.2207
+Gemini 3.1 Flash Lite,action,119,0.605,0.6471,-0.042,0.3827
+SmolVLM-2B,timed,246,0.2602,0.2602,0.0,0.7893
+Qwen3-VL-4B,timed,246,0.5122,0.5203,-0.0081,0.8551
+Gemini 3.1 Flash Lite,timed,234,0.6453,0.6239,0.0214,0.4725

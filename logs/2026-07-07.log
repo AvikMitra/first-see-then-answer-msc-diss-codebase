@@ -1,0 +1,80 @@
+10:44:35 | WARNING | coin | missing data/eval/raw/coin/annotations/COIN.json
+10:44:35 | INFO    | runner | loaded 0 COIN videos
+10:44:35 | INFO    | action_loader | generated 0 sequence_action items
+11:03:30 | INFO    | coin | loaded 50 videos (subset=testing, seed-stable sample)
+11:03:30 | INFO    | runner | loaded 50 COIN videos
+11:03:30 | INFO    | action_loader | generated 50 sequence_action items
+11:06:38 | INFO    | coin | loaded 50 videos (subset=testing, seed-stable sample)
+11:06:38 | INFO    | runner | loaded 50 COIN videos
+11:06:38 | INFO    | action_loader | generated 50 sequence_action items
+11:11:18 | INFO    | coin | loaded 50 videos (subset=testing, seed-stable sample)
+11:11:18 | INFO    | runner | loaded 50 COIN videos
+11:11:18 | INFO    | action_loader | generated 50 sequence_action items
+11:11:18 | INFO    | model.claude | Claude ready: claude-sonnet-4-6
+11:11:18 | INFO    | runner | === claude_claude-sonnet-4-6_fps10 (suite=action, fps=10.0, max_frames=24) ===
+11:11:18 | INFO    | runner | [sequence_action 1/50] coin_NLTJYBGTlYQ_seqact_003_004
+11:11:25 | INFO    | runner | [sequence_action 2/50] coin_J_WpyqeYamc_seqact_002_000
+11:11:31 | INFO    | runner | [sequence_action 3/50] coin_TxEoCjmZ6Co_seqact_001_003
+11:11:42 | INFO    | runner | [sequence_action 4/50] coin_HtUZmpsFKFA_seqact_001_003
+11:12:13 | INFO    | coin | loaded 50 videos (subset=testing, seed-stable sample)
+11:12:13 | INFO    | runner | loaded 50 COIN videos
+11:12:13 | INFO    | action_loader | generated 116 step_action items
+11:12:13 | INFO    | action_loader | generated 50 sequence_action items
+11:12:13 | INFO    | action_loader | generated 115 step_action items
+11:12:13 | INFO    | action_loader | generated 72 ablation_action items
+11:12:13 | INFO    | action_loader | generated 25 position_swap_action items
+11:12:13 | INFO    | model.claude | Claude ready: claude-sonnet-4-6
+11:12:13 | INFO    | runner | === claude_claude-sonnet-4-6_fps10 (suite=action, fps=10.0, max_frames=24) ===
+11:12:13 | INFO    | runner | [step_action 1/116] coin_NLTJYBGTlYQ_stepact_000
+11:12:25 | INFO    | runner | [step_action 2/116] coin_NLTJYBGTlYQ_stepact_003
+11:13:23 | WARNING | model.claude | attempt 1/3 failed for coin_NLTJYBGTlYQ_stepact_003: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcnX6H9cdo4Shyt5yEXj2'}
+11:13:28 | WARNING | model.claude | attempt 2/3 failed for coin_NLTJYBGTlYQ_stepact_003: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcnX6hYJzjgbnqqGYCPKf'}
+11:13:34 | WARNING | model.claude | attempt 3/3 failed for coin_NLTJYBGTlYQ_stepact_003: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcnX77vWZXuuqBku8neZy'}
+11:13:34 | ERROR   | model.claude | all retries failed for coin_NLTJYBGTlYQ_stepact_003
+11:13:34 | INFO    | runner | [step_action 3/116] coin_NLTJYBGTlYQ_stepact_004
+11:13:36 | WARNING | model.claude | attempt 1/3 failed for coin_NLTJYBGTlYQ_stepact_004: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcnX7HHaKdLQDnUbR8uFc'}
+11:13:42 | WARNING | model.claude | attempt 2/3 failed for coin_NLTJYBGTlYQ_stepact_004: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcnX7hXbHZLDU9Bne4unB'}
+11:13:47 | WARNING | model.claude | attempt 3/3 failed for coin_NLTJYBGTlYQ_stepact_004: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcnX86dA9uVcKwrJSjCam'}
+11:13:47 | ERROR   | model.claude | all retries failed for coin_NLTJYBGTlYQ_stepact_004
+11:13:47 | INFO    | runner | [step_action 4/116] coin_NLTJYBGTlYQ_stepactNOTA_000
+11:13:50 | WARNING | model.claude | attempt 1/3 failed for coin_NLTJYBGTlYQ_stepactNOTA_000: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcnX8HMKp7hXiCLt2qJA7'}
+11:13:55 | WARNING | model.claude | attempt 2/3 failed for coin_NLTJYBGTlYQ_stepactNOTA_000: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcnX8gsgaZgW1n5HrjbPJ'}
+11:14:01 | WARNING | model.claude | attempt 3/3 failed for coin_NLTJYBGTlYQ_stepactNOTA_000: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcnX969fJtXtwiKcSf1JJ'}
+11:14:01 | ERROR   | model.claude | all retries failed for coin_NLTJYBGTlYQ_stepactNOTA_000
+11:14:01 | INFO    | runner | [step_action 5/116] coin_TxEoCjmZ6Co_stepact_003
+11:14:03 | WARNING | model.claude | attempt 1/3 failed for coin_TxEoCjmZ6Co_stepact_003: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcnX9DnJC6e7cT3PAxY9Q'}
+11:14:08 | WARNING | model.claude | attempt 2/3 failed for coin_TxEoCjmZ6Co_stepact_003: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcnX9dNchvPvRajF8ynt3'}
+11:14:13 | WARNING | model.claude | attempt 3/3 failed for coin_TxEoCjmZ6Co_stepact_003: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcnXA2bd2GZDSkr1Xkvmp'}
+11:14:13 | ERROR   | model.claude | all retries failed for coin_TxEoCjmZ6Co_stepact_003
+11:14:13 | INFO    | runner | [step_action 6/116] coin_TxEoCjmZ6Co_stepactNOTA_000
+11:14:15 | WARNING | model.claude | attempt 1/3 failed for coin_TxEoCjmZ6Co_stepactNOTA_000: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcnXAARQjm3VH6xtwQdQz'}
+11:14:21 | WARNING | model.claude | attempt 2/3 failed for coin_TxEoCjmZ6Co_stepactNOTA_000: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcnXAZP3MgUgyfENXZbps'}
+11:14:26 | WARNING | model.claude | attempt 3/3 failed for coin_TxEoCjmZ6Co_stepactNOTA_000: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcnXAxTrM6yLz1zGjsRFS'}
+11:14:26 | ERROR   | model.claude | all retries failed for coin_TxEoCjmZ6Co_stepactNOTA_000
+11:14:26 | INFO    | runner | [step_action 7/116] coin_HtUZmpsFKFA_stepact_000
+11:14:28 | WARNING | model.claude | attempt 1/3 failed for coin_HtUZmpsFKFA_stepact_000: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcnXB92bjJJjufY4yZFBC'}
+11:14:34 | WARNING | model.claude | attempt 2/3 failed for coin_HtUZmpsFKFA_stepact_000: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcnXBYDsG1uCgCuAsMfss'}
+11:14:40 | WARNING | model.claude | attempt 3/3 failed for coin_HtUZmpsFKFA_stepact_000: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcnXBwJvmmgAyTA1yTys2'}
+11:14:40 | ERROR   | model.claude | all retries failed for coin_HtUZmpsFKFA_stepact_000
+11:14:40 | INFO    | runner | [step_action 8/116] coin_HtUZmpsFKFA_stepact_001
+11:14:43 | WARNING | model.claude | attempt 1/3 failed for coin_HtUZmpsFKFA_stepact_001: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcnXCASDTCPrGrEPbSxui'}
+11:14:48 | WARNING | model.claude | attempt 2/3 failed for coin_HtUZmpsFKFA_stepact_001: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcnXCajhjUZxtnPpcVFn4'}
+11:14:54 | WARNING | model.claude | attempt 3/3 failed for coin_HtUZmpsFKFA_stepact_001: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcnXCytysjqnhahBAUnEJ'}
+11:14:54 | ERROR   | model.claude | all retries failed for coin_HtUZmpsFKFA_stepact_001
+11:14:54 | INFO    | runner | [step_action 9/116] coin_HtUZmpsFKFA_stepact_003
+11:14:56 | WARNING | model.claude | attempt 1/3 failed for coin_HtUZmpsFKFA_stepact_003: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcnXD9DKGotWEFH6aiecK'}
+11:15:01 | WARNING | model.claude | attempt 2/3 failed for coin_HtUZmpsFKFA_stepact_003: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcnXDYNr5irD8Ku7CYftE'}
+11:15:07 | WARNING | model.claude | attempt 3/3 failed for coin_HtUZmpsFKFA_stepact_003: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcnXDxszfJwAyt8m6tWPM'}
+11:15:07 | ERROR   | model.claude | all retries failed for coin_HtUZmpsFKFA_stepact_003
+11:15:07 | INFO    | runner | [step_action 10/116] coin_HtUZmpsFKFA_stepactNOTA_000
+11:15:09 | WARNING | model.claude | attempt 1/3 failed for coin_HtUZmpsFKFA_stepactNOTA_000: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcnXE9dPz15fHT4LJeDRw'}
+11:15:15 | WARNING | model.claude | attempt 2/3 failed for coin_HtUZmpsFKFA_stepactNOTA_000: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcnXEYyb8ThzhgfRLyf9A'}
+11:15:20 | WARNING | model.claude | attempt 3/3 failed for coin_HtUZmpsFKFA_stepactNOTA_000: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcnXExL2cmXT4v7iZkQjo'}
+11:15:20 | ERROR   | model.claude | all retries failed for coin_HtUZmpsFKFA_stepactNOTA_000
+11:15:20 | INFO    | runner | [step_action 11/116] coin_fCVAUfbPy5w_stepact_000
+11:15:22 | WARNING | model.claude | attempt 1/3 failed for coin_fCVAUfbPy5w_stepact_000: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcnXF6asTnHw3ZDHwi9f7'}
+11:15:28 | WARNING | model.claude | attempt 2/3 failed for coin_fCVAUfbPy5w_stepact_000: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcnXFVfw3q2b1TixByHaE'}
+11:15:33 | WARNING | model.claude | attempt 3/3 failed for coin_fCVAUfbPy5w_stepact_000: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcnXFu1spC4uPwwd3TxNq'}
+11:15:33 | ERROR   | model.claude | all retries failed for coin_fCVAUfbPy5w_stepact_000
+11:15:33 | INFO    | runner | [step_action 12/116] coin_fCVAUfbPy5w_stepact_003
+11:15:35 | WARNING | model.claude | attempt 1/3 failed for coin_fCVAUfbPy5w_stepact_003: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcnXG3TNngsPXuYDyQeFc'}

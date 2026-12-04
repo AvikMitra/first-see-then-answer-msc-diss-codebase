@@ -1,0 +1,27 @@
+{
+  "n_total": 11,
+  "n_scored": 0,
+  "n_error": 10,
+  "n_unparsed": 1,
+  "n_correct": 0,
+  "accuracy": null,
+  "phase": "eval",
+  "model": "claude_claude-sonnet-4-6_fps10",
+  "exp_type": "step_action",
+  "n": 11,
+  "random_base": 0.25,
+  "by_position": {
+    "early": {
+      "n": 0,
+      "accuracy": null
+    },
+    "middle": {
+      "n": 0,
+      "accuracy": null
+    },
+    "late": {
+      "n": 0,
+      "accuracy": null
+    }
+  }
+}

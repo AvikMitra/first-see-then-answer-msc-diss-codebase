@@ -1,0 +1,15 @@
+variant,arm,comparator,reason,n_video,acc_arm,acc_comp,diff_video,ci_lo,ci_hi,p_video,sig,n_better,n_worse,n_novideo,diff_novideo,p_novideo,visual
+SmolVLM-2B,baselinek,none,cost of dropping 24 -> 8 frames,573,0.3124,0.2984,0.014,-0.0092,0.0371,0.302,,27,19,581,-0.0103,0.0771,0.0243
+SmolVLM-2B,retrieve,baselinek,"SigLIP selection vs uniform, both 8 frames",573,0.2984,0.3124,-0.014,-0.0366,0.0087,0.2913,,18,26,581,0.0,1.0,-0.014
+SmolVLM-2B,selfloc,baselinek,"self-localised selection vs uniform, both 8 frames",573,0.3054,0.3124,-0.007,-0.0307,0.0167,0.665,,22,26,581,0.0,1.0,-0.007
+SmolVLM-2B,selfloc,retrieve,"self-localisation vs frozen retrieval, both 8 frames",573,0.3054,0.2984,0.007,-0.0167,0.0307,0.665,,26,22,581,0.0,1.0,0.007
+SmolVLM-2B,softloc,none,"naming the window vs not, both 24 frames",573,0.3246,0.2984,0.0262,-0.0017,0.0541,0.0872,,41,26,581,-0.0103,0.0771,0.0365
+SmolVLM-2B,softloc,selfloc,"annotating vs filtering, same prediction",573,0.3246,0.3054,0.0192,-0.0127,0.0511,0.2837,,49,38,581,0.0,1.0,0.0192
+SmolVLM-2B,cot,none,"describe-then-answer vs direct, both 24 frames",573,0.3159,0.2984,0.0175,-0.0167,0.0516,0.3681,,55,45,581,-0.0275,0.0853,0.045
+Qwen3-VL-4B,baselinek,none,cost of dropping 24 -> 8 frames,569,0.304,0.3743,-0.0703,-0.1036,-0.037,0.0001,***,28,68,581,0.0,1.0,-0.0703
+Qwen3-VL-4B,retrieve,baselinek,"SigLIP selection vs uniform, both 8 frames",573,0.2932,0.3037,-0.0105,-0.0422,0.0212,0.5898,,40,46,581,0.0,1.0,-0.0105
+Qwen3-VL-4B,selfloc,baselinek,"self-localised selection vs uniform, both 8 frames",573,0.356,0.3037,0.0524,0.0198,0.0849,0.0025,**,61,31,581,0.0,1.0,0.0524
+Qwen3-VL-4B,selfloc,retrieve,"self-localisation vs frozen retrieval, both 8 frames",573,0.356,0.2932,0.0628,0.0301,0.0956,0.0003,***,65,29,581,0.0,1.0,0.0628
+Qwen3-VL-4B,softloc,none,"naming the window vs not, both 24 frames",569,0.3199,0.3743,-0.0545,-0.0892,-0.0198,0.0031,**,36,67,581,0.0,1.0,-0.0545
+Qwen3-VL-4B,softloc,selfloc,"annotating vs filtering, same prediction",573,0.3194,0.356,-0.0366,-0.0716,-0.0017,0.051,,42,63,581,0.0,1.0,-0.0366
+Qwen3-VL-4B,cot,none,"describe-then-answer vs direct, both 24 frames",531,0.4237,0.3748,0.049,-0.0073,0.1053,0.1022,,130,104,579,0.114,0.0004,-0.065

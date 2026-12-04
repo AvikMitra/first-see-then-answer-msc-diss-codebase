@@ -1,0 +1,1030 @@
+06:31:45 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | action_loader | generated 8 step_action items
+06:31:45 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | action_loader | generated 8 step_action items
+06:31:45 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | action_loader | generated 8 step_action items
+06:31:45 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | action_loader | generated 8 step_action items
+06:31:45 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | action_loader | generated 8 step_action items
+06:31:45 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | action_loader | generated 2 sequence_action items
+06:31:45 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | action_loader | generated 2 sequence_action items
+06:31:45 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | action_loader | generated 8 step_action items
+06:31:45 | INFO    | action_loader | generated 6 ablation_action items
+06:31:45 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | action_loader | generated 2 position_swap_action items
+06:31:45 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | coin | loaded 0 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | coin | loaded 0 videos (subset=training, seed-stable sample)
+06:31:45 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:31:45 | WARNING | coin | missing /tmp/pytest-of-root/pytest-5/test_missing_file0/annotations/COIN.json
+06:31:45 | INFO    | coin | loaded 0 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | coin | loaded 4 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | coin | loaded 8 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | coin | loaded 3/3 frozen videos (subset=testing)
+06:31:45 | WARNING | coin | 1 frozen vids not found on disk (skipped): ['vid999']
+06:31:45 | INFO    | coin | loaded 1/2 frozen videos (subset=testing)
+06:31:45 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | coin | loaded 3/3 frozen videos (subset=testing)
+06:31:45 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | coin | generated 9 step_query items
+06:31:45 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | coin | generated 3 step_query items
+06:31:45 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | coin | generated 3 step_query items
+06:31:45 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | coin | generated 3 step_query items
+06:31:45 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | coin | generated 3 step_query items
+06:31:45 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | coin | generated 3 step_query items
+06:31:45 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | coin | generated 3 step_query items
+06:31:45 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | coin | generated 3 step_query items
+06:31:45 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | coin | generated 2 sequence_query items
+06:31:45 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | coin | generated 1 sequence_query items
+06:31:45 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | coin | generated 1 sequence_query items
+06:31:45 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | coin | generated 1 sequence_query items
+06:31:45 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | coin | generated 1 sequence_query items
+06:31:45 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | coin | generated 3 step_query items
+06:31:45 | INFO    | coin | generated 3 frame_ablation items
+06:31:45 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | coin | generated 3 step_query items
+06:31:45 | INFO    | coin | generated 3 frame_ablation items
+06:31:45 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | coin | generated 3 step_query items
+06:31:45 | INFO    | coin | generated 3 frame_ablation items
+06:31:45 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | coin | generated 6 step_query items
+06:31:45 | INFO    | coin | generated 2 sequence_query items
+06:31:45 | INFO    | coin | generated 6 step_query items
+06:31:45 | INFO    | coin | generated 6 frame_ablation items
+06:31:45 | INFO    | coin | generated 2 position_swap_query items
+06:31:45 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | coin | generated 2 position_swap_query items
+06:31:45 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | coin | generated 1 position_swap_query items
+06:31:45 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | coin | generated 1 position_swap_query items
+06:31:45 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | coin | generated 1 position_swap_query items
+06:31:45 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | coin | generated 1 position_swap_query items
+06:31:45 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:31:45 | INFO    | coin | generated 1 position_swap_query items
+06:31:45 | INFO    | metrics | [eval] test - acc=1.000 f1=1.000
+06:31:45 | INFO    | metrics | [eval] test - acc=0.500 f1=0.500
+06:31:45 | INFO    | metrics | [eval] test - acc=1.000 f1=1.000
+06:31:45 | INFO    | metrics | [eval] test - acc=1.000 f1=1.000
+06:31:45 | INFO    | metrics | [eval] test - acc=0.833 f1=0.733
+06:31:45 | INFO    | metrics | [eval] test - acc=0.833 f1=0.733
+06:31:45 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-5/test_writes_metrics_and_table0/claude_step_query (n_new=2, n_total=2, n_error=0)
+06:31:45 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-5/test_table_reflects_full_accum0/claude_step_query (n_new=1, n_total=1, n_error=0)
+06:31:45 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-5/test_table_reflects_full_accum0/claude_step_query (n_new=1, n_total=2, n_error=0)
+06:31:45 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-5/test_runs_log_appends_one_line0/claude_step_query (n_new=1, n_total=1, n_error=0)
+06:31:45 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-5/test_runs_log_appends_one_line0/claude_step_query (n_new=1, n_total=2, n_error=0)
+06:31:45 | WARNING | video_processor | mask_middle: n=10 >= total=5; capping
+06:32:14 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | action_loader | generated 8 step_action items
+06:32:14 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | action_loader | generated 8 step_action items
+06:32:14 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | action_loader | generated 8 step_action items
+06:32:14 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | action_loader | generated 8 step_action items
+06:32:14 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | action_loader | generated 8 step_action items
+06:32:14 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | action_loader | generated 2 sequence_action items
+06:32:14 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | action_loader | generated 2 sequence_action items
+06:32:14 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | action_loader | generated 8 step_action items
+06:32:14 | INFO    | action_loader | generated 6 ablation_action items
+06:32:14 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | action_loader | generated 2 position_swap_action items
+06:32:14 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | coin | loaded 0 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | coin | loaded 0 videos (subset=training, seed-stable sample)
+06:32:14 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:32:14 | WARNING | coin | missing /tmp/pytest-of-root/pytest-6/test_missing_file0/annotations/COIN.json
+06:32:14 | INFO    | coin | loaded 0 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | coin | loaded 4 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | coin | loaded 8 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | coin | loaded 3/3 frozen videos (subset=testing)
+06:32:14 | WARNING | coin | 1 frozen vids not found on disk (skipped): ['vid999']
+06:32:14 | INFO    | coin | loaded 1/2 frozen videos (subset=testing)
+06:32:14 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | coin | loaded 3/3 frozen videos (subset=testing)
+06:32:14 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | coin | generated 9 step_query items
+06:32:14 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | coin | generated 3 step_query items
+06:32:14 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | coin | generated 3 step_query items
+06:32:14 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | coin | generated 3 step_query items
+06:32:14 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | coin | generated 3 step_query items
+06:32:14 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | coin | generated 3 step_query items
+06:32:14 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | coin | generated 3 step_query items
+06:32:14 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | coin | generated 3 step_query items
+06:32:14 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | coin | generated 2 sequence_query items
+06:32:14 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | coin | generated 1 sequence_query items
+06:32:14 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | coin | generated 1 sequence_query items
+06:32:14 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | coin | generated 1 sequence_query items
+06:32:14 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | coin | generated 1 sequence_query items
+06:32:14 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | coin | generated 3 step_query items
+06:32:14 | INFO    | coin | generated 3 frame_ablation items
+06:32:14 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | coin | generated 3 step_query items
+06:32:14 | INFO    | coin | generated 3 frame_ablation items
+06:32:14 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | coin | generated 3 step_query items
+06:32:14 | INFO    | coin | generated 3 frame_ablation items
+06:32:14 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | coin | generated 6 step_query items
+06:32:14 | INFO    | coin | generated 2 sequence_query items
+06:32:14 | INFO    | coin | generated 6 step_query items
+06:32:14 | INFO    | coin | generated 6 frame_ablation items
+06:32:14 | INFO    | coin | generated 2 position_swap_query items
+06:32:14 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | coin | generated 2 position_swap_query items
+06:32:14 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | coin | generated 1 position_swap_query items
+06:32:14 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | coin | generated 1 position_swap_query items
+06:32:14 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | coin | generated 1 position_swap_query items
+06:32:14 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | coin | generated 1 position_swap_query items
+06:32:14 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:32:14 | INFO    | coin | generated 1 position_swap_query items
+06:32:14 | INFO    | metrics | [eval] test - acc=1.000 f1=1.000
+06:32:14 | INFO    | metrics | [eval] test - acc=0.500 f1=0.500
+06:32:14 | INFO    | metrics | [eval] test - acc=1.000 f1=1.000
+06:32:14 | INFO    | metrics | [eval] test - acc=1.000 f1=1.000
+06:32:14 | INFO    | metrics | [eval] test - acc=0.833 f1=0.733
+06:32:14 | INFO    | metrics | [eval] test - acc=0.833 f1=0.733
+06:32:14 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-6/test_writes_metrics_and_table0/claude_step_query (n_new=2, n_total=2, n_error=0)
+06:32:14 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-6/test_table_reflects_full_accum0/claude_step_query (n_new=1, n_total=1, n_error=0)
+06:32:14 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-6/test_table_reflects_full_accum0/claude_step_query (n_new=1, n_total=2, n_error=0)
+06:32:14 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-6/test_runs_log_appends_one_line0/claude_step_query (n_new=1, n_total=1, n_error=0)
+06:32:14 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-6/test_runs_log_appends_one_line0/claude_step_query (n_new=1, n_total=2, n_error=0)
+06:32:14 | WARNING | video_processor | mask_middle: n=10 >= total=5; capping
+06:32:39 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | action_loader | generated 8 step_action items
+06:32:39 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | action_loader | generated 8 step_action items
+06:32:39 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | action_loader | generated 8 step_action items
+06:32:39 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | action_loader | generated 8 step_action items
+06:32:39 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | action_loader | generated 8 step_action items
+06:32:39 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | action_loader | generated 2 sequence_action items
+06:32:39 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | action_loader | generated 2 sequence_action items
+06:32:39 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | action_loader | generated 8 step_action items
+06:32:39 | INFO    | action_loader | generated 6 ablation_action items
+06:32:39 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | action_loader | generated 2 position_swap_action items
+06:32:39 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | coin | loaded 0 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | coin | loaded 0 videos (subset=training, seed-stable sample)
+06:32:39 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:32:39 | WARNING | coin | missing /tmp/pytest-of-root/pytest-7/test_missing_file0/annotations/COIN.json
+06:32:39 | INFO    | coin | loaded 0 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | coin | loaded 4 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | coin | loaded 8 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | coin | loaded 3/3 frozen videos (subset=testing)
+06:32:39 | WARNING | coin | 1 frozen vids not found on disk (skipped): ['vid999']
+06:32:39 | INFO    | coin | loaded 1/2 frozen videos (subset=testing)
+06:32:39 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | coin | loaded 3/3 frozen videos (subset=testing)
+06:32:39 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | coin | generated 9 step_query items
+06:32:39 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | coin | generated 3 step_query items
+06:32:39 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | coin | generated 3 step_query items
+06:32:39 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | coin | generated 3 step_query items
+06:32:39 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | coin | generated 3 step_query items
+06:32:39 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | coin | generated 3 step_query items
+06:32:39 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | coin | generated 3 step_query items
+06:32:39 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | coin | generated 3 step_query items
+06:32:39 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | coin | generated 2 sequence_query items
+06:32:39 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | coin | generated 1 sequence_query items
+06:32:39 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | coin | generated 1 sequence_query items
+06:32:39 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | coin | generated 1 sequence_query items
+06:32:39 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | coin | generated 1 sequence_query items
+06:32:39 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | coin | generated 3 step_query items
+06:32:39 | INFO    | coin | generated 3 frame_ablation items
+06:32:39 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | coin | generated 3 step_query items
+06:32:39 | INFO    | coin | generated 3 frame_ablation items
+06:32:39 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | coin | generated 3 step_query items
+06:32:39 | INFO    | coin | generated 3 frame_ablation items
+06:32:39 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | coin | generated 6 step_query items
+06:32:39 | INFO    | coin | generated 2 sequence_query items
+06:32:39 | INFO    | coin | generated 6 step_query items
+06:32:39 | INFO    | coin | generated 6 frame_ablation items
+06:32:39 | INFO    | coin | generated 2 position_swap_query items
+06:32:39 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | coin | generated 2 position_swap_query items
+06:32:39 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | coin | generated 1 position_swap_query items
+06:32:39 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | coin | generated 1 position_swap_query items
+06:32:39 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | coin | generated 1 position_swap_query items
+06:32:39 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | coin | generated 1 position_swap_query items
+06:32:39 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:32:39 | INFO    | coin | generated 1 position_swap_query items
+06:32:39 | INFO    | metrics | [eval] test - acc=1.000 f1=1.000
+06:32:39 | INFO    | metrics | [eval] test - acc=0.500 f1=0.500
+06:32:39 | INFO    | metrics | [eval] test - acc=1.000 f1=1.000
+06:32:39 | INFO    | metrics | [eval] test - acc=1.000 f1=1.000
+06:32:39 | INFO    | metrics | [eval] test - acc=0.833 f1=0.733
+06:32:39 | INFO    | metrics | [eval] test - acc=0.833 f1=0.733
+06:32:39 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-7/test_writes_metrics_and_table0/claude_step_query (n_new=2, n_total=2, n_error=0)
+06:32:39 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-7/test_table_reflects_full_accum0/claude_step_query (n_new=1, n_total=1, n_error=0)
+06:32:39 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-7/test_table_reflects_full_accum0/claude_step_query (n_new=1, n_total=2, n_error=0)
+06:32:39 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-7/test_runs_log_appends_one_line0/claude_step_query (n_new=1, n_total=1, n_error=0)
+06:32:39 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-7/test_runs_log_appends_one_line0/claude_step_query (n_new=1, n_total=2, n_error=0)
+06:32:39 | WARNING | video_processor | mask_middle: n=10 >= total=5; capping
+06:33:01 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | action_loader | generated 8 step_action items
+06:33:01 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | action_loader | generated 8 step_action items
+06:33:01 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | action_loader | generated 8 step_action items
+06:33:01 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | action_loader | generated 8 step_action items
+06:33:01 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | action_loader | generated 8 step_action items
+06:33:01 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | action_loader | generated 2 sequence_action items
+06:33:01 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | action_loader | generated 2 sequence_action items
+06:33:01 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | action_loader | generated 8 step_action items
+06:33:01 | INFO    | action_loader | generated 6 ablation_action items
+06:33:01 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | action_loader | generated 2 position_swap_action items
+06:33:01 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | coin | loaded 0 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | coin | loaded 0 videos (subset=training, seed-stable sample)
+06:33:01 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:33:01 | WARNING | coin | missing /tmp/pytest-of-root/pytest-8/test_missing_file0/annotations/COIN.json
+06:33:01 | INFO    | coin | loaded 0 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | coin | loaded 4 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | coin | loaded 8 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | coin | loaded 3/3 frozen videos (subset=testing)
+06:33:01 | WARNING | coin | 1 frozen vids not found on disk (skipped): ['vid999']
+06:33:01 | INFO    | coin | loaded 1/2 frozen videos (subset=testing)
+06:33:01 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | coin | loaded 3/3 frozen videos (subset=testing)
+06:33:01 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | coin | generated 9 step_query items
+06:33:01 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | coin | generated 3 step_query items
+06:33:01 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | coin | generated 3 step_query items
+06:33:01 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | coin | generated 3 step_query items
+06:33:01 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | coin | generated 3 step_query items
+06:33:01 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | coin | generated 3 step_query items
+06:33:01 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | coin | generated 3 step_query items
+06:33:01 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | coin | generated 3 step_query items
+06:33:01 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | coin | generated 2 sequence_query items
+06:33:01 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | coin | generated 1 sequence_query items
+06:33:01 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | coin | generated 1 sequence_query items
+06:33:01 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | coin | generated 1 sequence_query items
+06:33:01 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | coin | generated 1 sequence_query items
+06:33:01 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | coin | generated 3 step_query items
+06:33:01 | INFO    | coin | generated 3 frame_ablation items
+06:33:01 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | coin | generated 3 step_query items
+06:33:01 | INFO    | coin | generated 3 frame_ablation items
+06:33:01 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | coin | generated 3 step_query items
+06:33:01 | INFO    | coin | generated 3 frame_ablation items
+06:33:01 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | coin | generated 6 step_query items
+06:33:01 | INFO    | coin | generated 2 sequence_query items
+06:33:01 | INFO    | coin | generated 6 step_query items
+06:33:01 | INFO    | coin | generated 6 frame_ablation items
+06:33:01 | INFO    | coin | generated 2 position_swap_query items
+06:33:01 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | coin | generated 2 position_swap_query items
+06:33:01 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | coin | generated 1 position_swap_query items
+06:33:01 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | coin | generated 1 position_swap_query items
+06:33:01 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | coin | generated 1 position_swap_query items
+06:33:01 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | coin | generated 1 position_swap_query items
+06:33:01 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:01 | INFO    | coin | generated 1 position_swap_query items
+06:33:01 | INFO    | metrics | [eval] test - acc=1.000 f1=1.000
+06:33:01 | INFO    | metrics | [eval] test - acc=0.500 f1=0.500
+06:33:01 | INFO    | metrics | [eval] test - acc=1.000 f1=1.000
+06:33:01 | INFO    | metrics | [eval] test - acc=1.000 f1=1.000
+06:33:01 | INFO    | metrics | [eval] test - acc=0.833 f1=0.733
+06:33:01 | INFO    | metrics | [eval] test - acc=0.833 f1=0.733
+06:33:01 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-8/test_writes_metrics_and_table0/claude_step_query (n_new=2, n_total=2, n_error=0)
+06:33:01 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-8/test_table_reflects_full_accum0/claude_step_query (n_new=1, n_total=1, n_error=0)
+06:33:01 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-8/test_table_reflects_full_accum0/claude_step_query (n_new=1, n_total=2, n_error=0)
+06:33:01 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-8/test_runs_log_appends_one_line0/claude_step_query (n_new=1, n_total=1, n_error=0)
+06:33:01 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-8/test_runs_log_appends_one_line0/claude_step_query (n_new=1, n_total=2, n_error=0)
+06:33:01 | WARNING | video_processor | mask_middle: n=10 >= total=5; capping
+06:33:18 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | action_loader | generated 8 step_action items
+06:33:18 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | action_loader | generated 8 step_action items
+06:33:18 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | action_loader | generated 8 step_action items
+06:33:18 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | action_loader | generated 8 step_action items
+06:33:18 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | action_loader | generated 8 step_action items
+06:33:18 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | action_loader | generated 2 sequence_action items
+06:33:18 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | action_loader | generated 2 sequence_action items
+06:33:18 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | action_loader | generated 8 step_action items
+06:33:18 | INFO    | action_loader | generated 6 ablation_action items
+06:33:18 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | action_loader | generated 2 position_swap_action items
+06:33:18 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | coin | loaded 0 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | coin | loaded 0 videos (subset=training, seed-stable sample)
+06:33:18 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:33:18 | WARNING | coin | missing /tmp/pytest-of-root/pytest-9/test_missing_file0/annotations/COIN.json
+06:33:18 | INFO    | coin | loaded 0 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | coin | loaded 4 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | coin | loaded 8 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | coin | loaded 3/3 frozen videos (subset=testing)
+06:33:18 | WARNING | coin | 1 frozen vids not found on disk (skipped): ['vid999']
+06:33:18 | INFO    | coin | loaded 1/2 frozen videos (subset=testing)
+06:33:18 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | coin | loaded 3/3 frozen videos (subset=testing)
+06:33:18 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | coin | generated 9 step_query items
+06:33:18 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | coin | generated 3 step_query items
+06:33:18 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | coin | generated 3 step_query items
+06:33:18 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | coin | generated 3 step_query items
+06:33:18 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | coin | generated 3 step_query items
+06:33:18 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | coin | generated 3 step_query items
+06:33:18 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | coin | generated 3 step_query items
+06:33:18 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | coin | generated 3 step_query items
+06:33:18 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | coin | generated 2 sequence_query items
+06:33:18 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | coin | generated 1 sequence_query items
+06:33:18 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | coin | generated 1 sequence_query items
+06:33:18 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | coin | generated 1 sequence_query items
+06:33:18 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | coin | generated 1 sequence_query items
+06:33:18 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | coin | generated 3 step_query items
+06:33:18 | INFO    | coin | generated 3 frame_ablation items
+06:33:18 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | coin | generated 3 step_query items
+06:33:18 | INFO    | coin | generated 3 frame_ablation items
+06:33:18 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | coin | generated 3 step_query items
+06:33:18 | INFO    | coin | generated 3 frame_ablation items
+06:33:18 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | coin | generated 6 step_query items
+06:33:18 | INFO    | coin | generated 2 sequence_query items
+06:33:18 | INFO    | coin | generated 6 step_query items
+06:33:18 | INFO    | coin | generated 6 frame_ablation items
+06:33:18 | INFO    | coin | generated 2 position_swap_query items
+06:33:18 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | coin | generated 2 position_swap_query items
+06:33:18 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | coin | generated 1 position_swap_query items
+06:33:18 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | coin | generated 1 position_swap_query items
+06:33:18 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | coin | generated 1 position_swap_query items
+06:33:18 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | coin | generated 1 position_swap_query items
+06:33:18 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:18 | INFO    | coin | generated 1 position_swap_query items
+06:33:18 | INFO    | metrics | [eval] test - acc=1.000 f1=1.000
+06:33:18 | INFO    | metrics | [eval] test - acc=0.500 f1=0.500
+06:33:18 | INFO    | metrics | [eval] test - acc=1.000 f1=1.000
+06:33:18 | INFO    | metrics | [eval] test - acc=1.000 f1=1.000
+06:33:18 | INFO    | metrics | [eval] test - acc=0.833 f1=0.733
+06:33:18 | INFO    | metrics | [eval] test - acc=0.833 f1=0.733
+06:33:18 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-9/test_writes_metrics_and_table0/claude_step_query (n_new=2, n_total=2, n_error=0)
+06:33:18 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-9/test_table_reflects_full_accum0/claude_step_query (n_new=1, n_total=1, n_error=0)
+06:33:18 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-9/test_table_reflects_full_accum0/claude_step_query (n_new=1, n_total=2, n_error=0)
+06:33:18 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-9/test_runs_log_appends_one_line0/claude_step_query (n_new=1, n_total=1, n_error=0)
+06:33:18 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-9/test_runs_log_appends_one_line0/claude_step_query (n_new=1, n_total=2, n_error=0)
+06:33:18 | WARNING | video_processor | mask_middle: n=10 >= total=5; capping
+06:33:49 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | action_loader | generated 8 step_action items
+06:33:49 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | action_loader | generated 8 step_action items
+06:33:49 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | action_loader | generated 8 step_action items
+06:33:49 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | action_loader | generated 8 step_action items
+06:33:49 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | action_loader | generated 8 step_action items
+06:33:49 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | action_loader | generated 2 sequence_action items
+06:33:49 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | action_loader | generated 2 sequence_action items
+06:33:49 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | action_loader | generated 8 step_action items
+06:33:49 | INFO    | action_loader | generated 6 ablation_action items
+06:33:49 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | action_loader | generated 2 position_swap_action items
+06:33:49 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | coin | loaded 0 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | coin | loaded 0 videos (subset=training, seed-stable sample)
+06:33:49 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:33:49 | WARNING | coin | missing /tmp/pytest-of-root/pytest-10/test_missing_file0/annotations/COIN.json
+06:33:49 | INFO    | coin | loaded 0 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | coin | loaded 4 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | coin | loaded 8 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | coin | loaded 3/3 frozen videos (subset=testing)
+06:33:49 | WARNING | coin | 1 frozen vids not found on disk (skipped): ['vid999']
+06:33:49 | INFO    | coin | loaded 1/2 frozen videos (subset=testing)
+06:33:49 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | coin | loaded 3/3 frozen videos (subset=testing)
+06:33:49 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | coin | generated 9 step_query items
+06:33:49 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | coin | generated 3 step_query items
+06:33:49 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | coin | generated 3 step_query items
+06:33:49 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | coin | generated 3 step_query items
+06:33:49 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | coin | generated 3 step_query items
+06:33:49 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | coin | generated 3 step_query items
+06:33:49 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | coin | generated 3 step_query items
+06:33:49 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | coin | generated 3 step_query items
+06:33:49 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | coin | generated 2 sequence_query items
+06:33:49 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | coin | generated 1 sequence_query items
+06:33:49 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | coin | generated 1 sequence_query items
+06:33:49 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | coin | generated 1 sequence_query items
+06:33:49 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | coin | generated 1 sequence_query items
+06:33:49 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | coin | generated 3 step_query items
+06:33:49 | INFO    | coin | generated 3 frame_ablation items
+06:33:49 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | coin | generated 3 step_query items
+06:33:49 | INFO    | coin | generated 3 frame_ablation items
+06:33:49 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | coin | generated 3 step_query items
+06:33:49 | INFO    | coin | generated 3 frame_ablation items
+06:33:49 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | coin | generated 6 step_query items
+06:33:49 | INFO    | coin | generated 2 sequence_query items
+06:33:49 | INFO    | coin | generated 6 step_query items
+06:33:49 | INFO    | coin | generated 6 frame_ablation items
+06:33:49 | INFO    | coin | generated 2 position_swap_query items
+06:33:49 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | coin | generated 2 position_swap_query items
+06:33:49 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | coin | generated 1 position_swap_query items
+06:33:49 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | coin | generated 1 position_swap_query items
+06:33:49 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | coin | generated 1 position_swap_query items
+06:33:49 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | coin | generated 1 position_swap_query items
+06:33:49 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:33:49 | INFO    | coin | generated 1 position_swap_query items
+06:33:49 | INFO    | metrics | [eval] test - acc=1.000 f1=1.000
+06:33:49 | INFO    | metrics | [eval] test - acc=0.500 f1=0.500
+06:33:49 | INFO    | metrics | [eval] test - acc=1.000 f1=1.000
+06:33:49 | INFO    | metrics | [eval] test - acc=1.000 f1=1.000
+06:33:49 | INFO    | metrics | [eval] test - acc=0.833 f1=0.733
+06:33:49 | INFO    | metrics | [eval] test - acc=0.833 f1=0.733
+06:33:49 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-10/test_writes_metrics_and_table0/claude_step_query (n_new=2, n_total=2, n_error=0)
+06:33:49 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-10/test_table_reflects_full_accum0/claude_step_query (n_new=1, n_total=1, n_error=0)
+06:33:49 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-10/test_table_reflects_full_accum0/claude_step_query (n_new=1, n_total=2, n_error=0)
+06:33:49 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-10/test_runs_log_appends_one_line0/claude_step_query (n_new=1, n_total=1, n_error=0)
+06:33:49 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-10/test_runs_log_appends_one_line0/claude_step_query (n_new=1, n_total=2, n_error=0)
+06:33:49 | WARNING | video_processor | mask_middle: n=10 >= total=5; capping
+06:34:04 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | action_loader | generated 8 step_action items
+06:34:04 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | action_loader | generated 8 step_action items
+06:34:04 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | action_loader | generated 8 step_action items
+06:34:04 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | action_loader | generated 8 step_action items
+06:34:04 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | action_loader | generated 8 step_action items
+06:34:04 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | action_loader | generated 2 sequence_action items
+06:34:04 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | action_loader | generated 2 sequence_action items
+06:34:04 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | action_loader | generated 8 step_action items
+06:34:04 | INFO    | action_loader | generated 6 ablation_action items
+06:34:04 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | action_loader | generated 2 position_swap_action items
+06:34:04 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | coin | loaded 0 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | coin | loaded 0 videos (subset=training, seed-stable sample)
+06:34:04 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:34:04 | WARNING | coin | missing /tmp/pytest-of-root/pytest-11/test_missing_file0/annotations/COIN.json
+06:34:04 | INFO    | coin | loaded 0 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | coin | loaded 4 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | coin | loaded 8 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | coin | loaded 3/3 frozen videos (subset=testing)
+06:34:04 | WARNING | coin | 1 frozen vids not found on disk (skipped): ['vid999']
+06:34:04 | INFO    | coin | loaded 1/2 frozen videos (subset=testing)
+06:34:04 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | coin | loaded 3/3 frozen videos (subset=testing)
+06:34:04 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | coin | generated 9 step_query items
+06:34:04 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | coin | generated 3 step_query items
+06:34:04 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | coin | generated 3 step_query items
+06:34:04 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | coin | generated 3 step_query items
+06:34:04 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | coin | generated 3 step_query items
+06:34:04 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | coin | generated 3 step_query items
+06:34:04 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | coin | generated 3 step_query items
+06:34:04 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | coin | generated 3 step_query items
+06:34:04 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | coin | generated 2 sequence_query items
+06:34:04 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | coin | generated 1 sequence_query items
+06:34:04 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | coin | generated 1 sequence_query items
+06:34:04 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | coin | generated 1 sequence_query items
+06:34:04 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | coin | generated 1 sequence_query items
+06:34:04 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | coin | generated 3 step_query items
+06:34:04 | INFO    | coin | generated 3 frame_ablation items
+06:34:04 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | coin | generated 3 step_query items
+06:34:04 | INFO    | coin | generated 3 frame_ablation items
+06:34:04 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | coin | generated 3 step_query items
+06:34:04 | INFO    | coin | generated 3 frame_ablation items
+06:34:04 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | coin | generated 6 step_query items
+06:34:04 | INFO    | coin | generated 2 sequence_query items
+06:34:04 | INFO    | coin | generated 6 step_query items
+06:34:04 | INFO    | coin | generated 6 frame_ablation items
+06:34:04 | INFO    | coin | generated 2 position_swap_query items
+06:34:04 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | coin | generated 2 position_swap_query items
+06:34:04 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | coin | generated 1 position_swap_query items
+06:34:04 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | coin | generated 1 position_swap_query items
+06:34:04 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | coin | generated 1 position_swap_query items
+06:34:04 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | coin | generated 1 position_swap_query items
+06:34:04 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:34:04 | INFO    | coin | generated 1 position_swap_query items
+06:34:04 | INFO    | metrics | [eval] test - acc=1.000 f1=1.000
+06:34:04 | INFO    | metrics | [eval] test - acc=0.500 f1=0.500
+06:34:04 | INFO    | metrics | [eval] test - acc=1.000 f1=1.000
+06:34:04 | INFO    | metrics | [eval] test - acc=1.000 f1=1.000
+06:34:04 | INFO    | metrics | [eval] test - acc=0.833 f1=0.733
+06:34:04 | INFO    | metrics | [eval] test - acc=0.833 f1=0.733
+06:34:04 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-11/test_writes_metrics_and_table0/claude_step_query (n_new=2, n_total=2, n_error=0)
+06:34:04 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-11/test_table_reflects_full_accum0/claude_step_query (n_new=1, n_total=1, n_error=0)
+06:34:04 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-11/test_table_reflects_full_accum0/claude_step_query (n_new=1, n_total=2, n_error=0)
+06:34:04 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-11/test_runs_log_appends_one_line0/claude_step_query (n_new=1, n_total=1, n_error=0)
+06:34:04 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-11/test_runs_log_appends_one_line0/claude_step_query (n_new=1, n_total=2, n_error=0)
+06:34:04 | WARNING | video_processor | mask_middle: n=10 >= total=5; capping
+06:51:54 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:51:54 | INFO    | action_loader | generated 8 step_action items
+06:51:54 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:51:54 | INFO    | action_loader | generated 8 step_action items
+06:51:54 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:51:54 | INFO    | action_loader | generated 8 step_action items
+06:51:54 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:51:54 | INFO    | action_loader | generated 8 step_action items
+06:51:54 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:51:54 | INFO    | action_loader | generated 8 step_action items
+06:51:54 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:51:54 | INFO    | action_loader | generated 2 sequence_action items
+06:51:54 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:51:54 | INFO    | action_loader | generated 2 sequence_action items
+06:51:54 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:51:54 | INFO    | action_loader | generated 8 step_action items
+06:51:54 | INFO    | action_loader | generated 6 ablation_action items
+06:51:54 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:51:54 | INFO    | action_loader | generated 2 position_swap_action items
+06:51:54 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+06:51:54 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:51:54 | INFO    | coin | loaded 0 videos (subset=testing, seed-stable sample)
+06:51:54 | INFO    | coin | loaded 0 videos (subset=training, seed-stable sample)
+06:51:54 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:51:54 | WARNING | coin | missing /tmp/pytest-of-root/pytest-13/test_missing_file0/annotations/COIN.json
+06:51:54 | INFO    | coin | loaded 0 videos (subset=testing, seed-stable sample)
+06:51:54 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:51:54 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:51:54 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:51:54 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:51:54 | INFO    | coin | loaded 4 videos (subset=testing, seed-stable sample)
+06:51:54 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:51:54 | INFO    | coin | loaded 8 videos (subset=testing, seed-stable sample)
+06:51:54 | INFO    | coin | loaded 3/3 frozen videos (subset=testing)
+06:51:54 | WARNING | coin | 1 frozen vids not found on disk (skipped): ['vid999']
+06:51:54 | INFO    | coin | loaded 1/2 frozen videos (subset=testing)
+06:51:54 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+06:51:54 | INFO    | coin | loaded 3/3 frozen videos (subset=testing)
+06:51:54 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+06:51:54 | INFO    | coin | generated 9 step_query items
+06:51:55 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:51:55 | INFO    | coin | generated 3 step_query items
+06:51:55 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:51:55 | INFO    | coin | generated 3 step_query items
+06:51:55 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:51:55 | INFO    | coin | generated 3 step_query items
+06:51:55 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:51:55 | INFO    | coin | generated 3 step_query items
+06:51:55 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:51:55 | INFO    | coin | generated 3 step_query items
+06:51:55 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:51:55 | INFO    | coin | generated 3 step_query items
+06:51:55 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:51:55 | INFO    | coin | generated 3 step_query items
+06:51:55 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:51:55 | INFO    | coin | generated 2 sequence_query items
+06:51:55 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:51:55 | INFO    | coin | generated 1 sequence_query items
+06:51:55 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:51:55 | INFO    | coin | generated 1 sequence_query items
+06:51:55 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:51:55 | INFO    | coin | generated 1 sequence_query items
+06:51:55 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:51:55 | INFO    | coin | generated 1 sequence_query items
+06:51:55 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:51:55 | INFO    | coin | generated 3 step_query items
+06:51:55 | INFO    | coin | generated 3 frame_ablation items
+06:51:55 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:51:55 | INFO    | coin | generated 3 step_query items
+06:51:55 | INFO    | coin | generated 3 frame_ablation items
+06:51:55 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:51:55 | INFO    | coin | generated 3 step_query items
+06:51:55 | INFO    | coin | generated 3 frame_ablation items
+06:51:55 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:51:55 | INFO    | coin | generated 6 step_query items
+06:51:55 | INFO    | coin | generated 2 sequence_query items
+06:51:55 | INFO    | coin | generated 6 step_query items
+06:51:55 | INFO    | coin | generated 6 frame_ablation items
+06:51:55 | INFO    | coin | generated 2 position_swap_query items
+06:51:55 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:51:55 | INFO    | coin | generated 2 position_swap_query items
+06:51:55 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:51:55 | INFO    | coin | generated 1 position_swap_query items
+06:51:55 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:51:55 | INFO    | coin | generated 1 position_swap_query items
+06:51:55 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:51:55 | INFO    | coin | generated 1 position_swap_query items
+06:51:55 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:51:55 | INFO    | coin | generated 1 position_swap_query items
+06:51:55 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:51:55 | INFO    | coin | generated 1 position_swap_query items
+06:51:55 | INFO    | metrics | [eval] test - acc=1.000 f1=1.000
+06:51:55 | INFO    | metrics | [eval] test - acc=0.500 f1=0.500
+06:51:55 | INFO    | metrics | [eval] test - acc=1.000 f1=1.000
+06:51:55 | INFO    | metrics | [eval] test - acc=1.000 f1=1.000
+06:51:55 | INFO    | metrics | [eval] test - acc=0.833 f1=0.733
+06:51:55 | INFO    | metrics | [eval] test - acc=0.833 f1=0.733
+06:51:55 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-13/test_writes_metrics_and_table0/claude_step_query (n_new=2, n_total=2, n_error=0)
+06:51:55 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-13/test_table_reflects_full_accum0/claude_step_query (n_new=1, n_total=1, n_error=0)
+06:51:55 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-13/test_table_reflects_full_accum0/claude_step_query (n_new=1, n_total=2, n_error=0)
+06:51:55 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-13/test_runs_log_appends_one_line0/claude_step_query (n_new=1, n_total=1, n_error=0)
+06:51:55 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-13/test_runs_log_appends_one_line0/claude_step_query (n_new=1, n_total=2, n_error=0)
+06:51:55 | WARNING | video_processor | mask_middle: n=10 >= total=5; capping
+06:52:53 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | action_loader | generated 8 step_action items
+06:52:53 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | action_loader | generated 8 step_action items
+06:52:53 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | action_loader | generated 8 step_action items
+06:52:53 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | action_loader | generated 8 step_action items
+06:52:53 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | action_loader | generated 8 step_action items
+06:52:53 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | action_loader | generated 2 sequence_action items
+06:52:53 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | action_loader | generated 2 sequence_action items
+06:52:53 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | action_loader | generated 8 step_action items
+06:52:53 | INFO    | action_loader | generated 6 ablation_action items
+06:52:53 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | action_loader | generated 2 position_swap_action items
+06:52:53 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | coin | loaded 0 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | coin | loaded 0 videos (subset=training, seed-stable sample)
+06:52:53 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:52:53 | WARNING | coin | missing /tmp/pytest-of-root/pytest-14/test_missing_file0/annotations/COIN.json
+06:52:53 | INFO    | coin | loaded 0 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | coin | loaded 4 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | coin | loaded 8 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | coin | loaded 3/3 frozen videos (subset=testing)
+06:52:53 | WARNING | coin | 1 frozen vids not found on disk (skipped): ['vid999']
+06:52:53 | INFO    | coin | loaded 1/2 frozen videos (subset=testing)
+06:52:53 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | coin | loaded 3/3 frozen videos (subset=testing)
+06:52:53 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | coin | generated 9 step_query items
+06:52:53 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | coin | generated 3 step_query items
+06:52:53 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | coin | generated 3 step_query items
+06:52:53 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | coin | generated 3 step_query items
+06:52:53 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | coin | generated 3 step_query items
+06:52:53 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | coin | generated 3 step_query items
+06:52:53 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | coin | generated 3 step_query items
+06:52:53 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | coin | generated 3 step_query items
+06:52:53 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | coin | generated 2 sequence_query items
+06:52:53 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | coin | generated 1 sequence_query items
+06:52:53 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | coin | generated 1 sequence_query items
+06:52:53 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | coin | generated 1 sequence_query items
+06:52:53 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | coin | generated 1 sequence_query items
+06:52:53 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | coin | generated 3 step_query items
+06:52:53 | INFO    | coin | generated 3 frame_ablation items
+06:52:53 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | coin | generated 3 step_query items
+06:52:53 | INFO    | coin | generated 3 frame_ablation items
+06:52:53 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | coin | generated 3 step_query items
+06:52:53 | INFO    | coin | generated 3 frame_ablation items
+06:52:53 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | coin | generated 6 step_query items
+06:52:53 | INFO    | coin | generated 2 sequence_query items
+06:52:53 | INFO    | coin | generated 6 step_query items
+06:52:53 | INFO    | coin | generated 6 frame_ablation items
+06:52:53 | INFO    | coin | generated 2 position_swap_query items
+06:52:53 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | coin | generated 2 position_swap_query items
+06:52:53 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | coin | generated 1 position_swap_query items
+06:52:53 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | coin | generated 1 position_swap_query items
+06:52:53 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | coin | generated 1 position_swap_query items
+06:52:53 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | coin | generated 1 position_swap_query items
+06:52:53 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:52:53 | INFO    | coin | generated 1 position_swap_query items
+06:52:53 | INFO    | metrics | [eval] test - acc=1.000 f1=1.000
+06:52:53 | INFO    | metrics | [eval] test - acc=0.500 f1=0.500
+06:52:53 | INFO    | metrics | [eval] test - acc=1.000 f1=1.000
+06:52:53 | INFO    | metrics | [eval] test - acc=1.000 f1=1.000
+06:52:53 | INFO    | metrics | [eval] test - acc=0.833 f1=0.733
+06:52:53 | INFO    | metrics | [eval] test - acc=0.833 f1=0.733
+06:52:54 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-14/test_writes_metrics_and_table0/claude_step_query (n_new=2, n_total=2, n_error=0)
+06:52:54 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-14/test_table_reflects_full_accum0/claude_step_query (n_new=1, n_total=1, n_error=0)
+06:52:54 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-14/test_table_reflects_full_accum0/claude_step_query (n_new=1, n_total=2, n_error=0)
+06:52:54 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-14/test_runs_log_appends_one_line0/claude_step_query (n_new=1, n_total=1, n_error=0)
+06:52:54 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-14/test_runs_log_appends_one_line0/claude_step_query (n_new=1, n_total=2, n_error=0)
+06:52:54 | WARNING | video_processor | mask_middle: n=10 >= total=5; capping
+06:53:43 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | action_loader | generated 8 step_action items
+06:53:43 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | action_loader | generated 8 step_action items
+06:53:43 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | action_loader | generated 8 step_action items
+06:53:43 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | action_loader | generated 8 step_action items
+06:53:43 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | action_loader | generated 8 step_action items
+06:53:43 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | action_loader | generated 2 sequence_action items
+06:53:43 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | action_loader | generated 2 sequence_action items
+06:53:43 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | action_loader | generated 8 step_action items
+06:53:43 | INFO    | action_loader | generated 6 ablation_action items
+06:53:43 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | action_loader | generated 2 position_swap_action items
+06:53:43 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | coin | loaded 0 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | coin | loaded 0 videos (subset=training, seed-stable sample)
+06:53:43 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:53:43 | WARNING | coin | missing /tmp/pytest-of-root/pytest-15/test_missing_file0/annotations/COIN.json
+06:53:43 | INFO    | coin | loaded 0 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | coin | loaded 4 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | coin | loaded 8 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | coin | loaded 3/3 frozen videos (subset=testing)
+06:53:43 | WARNING | coin | 1 frozen vids not found on disk (skipped): ['vid999']
+06:53:43 | INFO    | coin | loaded 1/2 frozen videos (subset=testing)
+06:53:43 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | coin | loaded 3/3 frozen videos (subset=testing)
+06:53:43 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | coin | generated 9 step_query items
+06:53:43 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | coin | generated 3 step_query items
+06:53:43 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | coin | generated 3 step_query items
+06:53:43 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | coin | generated 3 step_query items
+06:53:43 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | coin | generated 3 step_query items
+06:53:43 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | coin | generated 3 step_query items
+06:53:43 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | coin | generated 3 step_query items
+06:53:43 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | coin | generated 3 step_query items
+06:53:43 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | coin | generated 2 sequence_query items
+06:53:43 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | coin | generated 1 sequence_query items
+06:53:43 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | coin | generated 1 sequence_query items
+06:53:43 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | coin | generated 1 sequence_query items
+06:53:43 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | coin | generated 1 sequence_query items
+06:53:43 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | coin | generated 3 step_query items
+06:53:43 | INFO    | coin | generated 3 frame_ablation items
+06:53:43 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | coin | generated 3 step_query items
+06:53:43 | INFO    | coin | generated 3 frame_ablation items
+06:53:43 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | coin | generated 3 step_query items
+06:53:43 | INFO    | coin | generated 3 frame_ablation items
+06:53:43 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | coin | generated 6 step_query items
+06:53:43 | INFO    | coin | generated 2 sequence_query items
+06:53:43 | INFO    | coin | generated 6 step_query items
+06:53:43 | INFO    | coin | generated 6 frame_ablation items
+06:53:43 | INFO    | coin | generated 2 position_swap_query items
+06:53:43 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | coin | generated 2 position_swap_query items
+06:53:43 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | coin | generated 1 position_swap_query items
+06:53:43 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | coin | generated 1 position_swap_query items
+06:53:43 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | coin | generated 1 position_swap_query items
+06:53:43 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | coin | generated 1 position_swap_query items
+06:53:43 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+06:53:43 | INFO    | coin | generated 1 position_swap_query items
+06:53:43 | INFO    | metrics | [eval] test - acc=1.000 f1=1.000
+06:53:43 | INFO    | metrics | [eval] test - acc=0.500 f1=0.500
+06:53:43 | INFO    | metrics | [eval] test - acc=1.000 f1=1.000
+06:53:43 | INFO    | metrics | [eval] test - acc=1.000 f1=1.000
+06:53:43 | INFO    | metrics | [eval] test - acc=0.833 f1=0.733
+06:53:43 | INFO    | metrics | [eval] test - acc=0.833 f1=0.733
+06:53:43 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-15/test_writes_metrics_and_table0/claude_step_query (n_new=2, n_total=2, n_error=0)
+06:53:43 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-15/test_table_reflects_full_accum0/claude_step_query (n_new=1, n_total=1, n_error=0)
+06:53:43 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-15/test_table_reflects_full_accum0/claude_step_query (n_new=1, n_total=2, n_error=0)
+06:53:43 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-15/test_runs_log_appends_one_line0/claude_step_query (n_new=1, n_total=1, n_error=0)
+06:53:43 | INFO    | results_saver | finalised /tmp/pytest-of-root/pytest-15/test_runs_log_appends_one_line0/claude_step_query (n_new=1, n_total=2, n_error=0)
+06:53:43 | WARNING | video_processor | mask_middle: n=10 >= total=5; capping

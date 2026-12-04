@@ -1,0 +1,1 @@
+{"n_total": 647, "n_scored": 647, "n_error": 0, "n_unparsed": 0, "n_correct": 238, "accuracy": 0.3679, "phase": "eval", "model": "gemini_gemini-3.1-flash-lite_novideo", "exp_type": "step_query", "n": 647, "random_base": 0.25, "by_position": {"early": {"n": 197, "accuracy": 0.401}, "middle": {"n": 239, "accuracy": 0.2301}, "late": {"n": 211, "accuracy": 0.4929}}, "no_video": true}

@@ -1,0 +1,29 @@
+{
+  "n_total": 106,
+  "n_scored": 106,
+  "n_error": 0,
+  "n_unparsed": 0,
+  "n_correct": 48,
+  "accuracy": 0.4528,
+  "phase": "eval",
+  "model": "smolvlm_SmolVLM-Instruct_cuda_fps0.15",
+  "exp_type": "position_swap_action",
+  "n": 106,
+  "random_base": 0.25,
+  "position_effect": {
+    "n_pairs": 53,
+    "flip_rate": 0.0189,
+    "true_position_acc": 0.4528,
+    "swapped_acc": 0.4528,
+    "drop": 0.0,
+    "mcnemar": {
+      "n_pairs": 53,
+      "n_discordant": 0,
+      "a_only_correct": 0,
+      "b_only_correct": 0,
+      "chi2": 0.0,
+      "p_value": 1.0,
+      "significant": false
+    }
+  }
+}

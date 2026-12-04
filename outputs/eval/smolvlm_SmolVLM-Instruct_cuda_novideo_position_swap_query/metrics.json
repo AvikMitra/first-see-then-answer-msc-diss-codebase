@@ -1,0 +1,28 @@
+{
+  "n_total": 750,
+  "n_scored": 741,
+  "n_error": 0,
+  "n_unparsed": 9,
+  "n_correct": 186,
+  "accuracy": 0.251,
+  "phase": "eval",
+  "model": "smolvlm_SmolVLM-Instruct_cuda_novideo",
+  "exp_type": "position_swap_query",
+  "n": 750,
+  "random_base": 0.25,
+  "by_position": {
+    "early": {
+      "n": 741,
+      "accuracy": 0.251
+    },
+    "middle": {
+      "n": 0,
+      "accuracy": null
+    },
+    "late": {
+      "n": 0,
+      "accuracy": null
+    }
+  },
+  "no_video": true
+}

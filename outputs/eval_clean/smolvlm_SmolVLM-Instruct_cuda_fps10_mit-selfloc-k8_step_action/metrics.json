@@ -1,0 +1,1 @@
+{"n_total": 592, "n_scored": 584, "n_error": 8, "n_unparsed": 0, "n_correct": 180, "accuracy": 0.3082, "phase": "eval", "model": "smolvlm_SmolVLM-Instruct_cuda_fps10_mit-selfloc-k8", "exp_type": "step_action", "n": 584, "random_base": 0.25, "by_position": {"early": {"n": 204, "accuracy": 0.3039}, "middle": {"n": 174, "accuracy": 0.3506}, "late": {"n": 206, "accuracy": 0.2767}}}

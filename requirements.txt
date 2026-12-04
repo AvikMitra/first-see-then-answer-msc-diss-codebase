@@ -1,0 +1,21 @@
+# core
+PyYAML
+numpy
+matplotlib
+Pillow
+pytest
+
+# local models (need a CUDA GPU)
+torch
+transformers>=4.57
+accelerate
+bitsandbytes
+sentencepiece
+protobuf
+
+# API models
+anthropic
+google-genai
+
+# data acquisition
+yt-dlp

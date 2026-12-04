@@ -1,0 +1,305 @@
+00:29:11 | INFO    | coin | loaded 50 videos (subset=testing, seed-stable sample)
+00:29:11 | INFO    | runner | loaded 50 COIN videos
+00:29:11 | INFO    | coin | generated 132 step_query items
+00:29:11 | INFO    | coin | generated 49 sequence_query items
+00:29:11 | INFO    | coin | generated 132 step_query items
+00:29:11 | INFO    | coin | generated 132 frame_ablation items
+00:29:11 | INFO    | coin | generated 50 position_swap_query items
+00:29:11 | INFO    | model.claude | Claude ready: claude-sonnet-4-6
+00:29:11 | INFO    | runner | === claude_claude-sonnet-4-6 ===
+00:29:11 | INFO    | runner | step_query: 32/132 already completed, resuming with 100 pending
+00:29:11 | INFO    | runner | [step_query 1/100] coin_4dQpm1mITis_step_004
+00:29:12 | WARNING | model.claude | attempt 1/3 failed for coin_4dQpm1mITis_step_004: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcM4TJR7ajXWDH7ReCDUf'}
+00:29:18 | WARNING | model.claude | attempt 2/3 failed for coin_4dQpm1mITis_step_004: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcM4ThWvARC8XwjB1PGn7'}
+00:29:23 | WARNING | model.claude | attempt 3/3 failed for coin_4dQpm1mITis_step_004: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcM4U6MbfNermssHLr7xg'}
+00:29:23 | ERROR   | model.claude | all retries failed for coin_4dQpm1mITis_step_004
+00:29:23 | INFO    | runner | [step_query 2/100] coin_4dQpm1mITis_step_009
+00:29:24 | WARNING | model.claude | attempt 1/3 failed for coin_4dQpm1mITis_step_009: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcM4UBBZhQr8HcXJFhnSD'}
+00:29:55 | INFO    | coin | loaded 50 videos (subset=testing, seed-stable sample)
+00:29:55 | INFO    | runner | loaded 50 COIN videos
+00:29:55 | INFO    | coin | generated 132 step_query items
+00:29:55 | INFO    | coin | generated 49 sequence_query items
+00:29:55 | INFO    | coin | generated 132 step_query items
+00:29:55 | INFO    | coin | generated 132 frame_ablation items
+00:29:55 | INFO    | coin | generated 50 position_swap_query items
+00:29:55 | INFO    | model.claude | Claude ready: claude-sonnet-4-6
+00:29:55 | INFO    | runner | === claude_claude-sonnet-4-6 ===
+00:29:55 | INFO    | runner | step_query: 33/132 already completed, resuming with 99 pending
+00:29:55 | INFO    | runner | [step_query 1/99] coin_4dQpm1mITis_step_009
+00:29:56 | WARNING | model.claude | attempt 1/3 failed for coin_4dQpm1mITis_step_009: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcM4WXrq5bipbRdYJJSWT'}
+00:30:02 | WARNING | model.claude | attempt 2/3 failed for coin_4dQpm1mITis_step_009: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcM4WvoxReuEUS1AqCqGs'}
+00:30:07 | WARNING | model.claude | attempt 3/3 failed for coin_4dQpm1mITis_step_009: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcM4XKirHYDnxtHVUJcYe'}
+00:30:07 | ERROR   | model.claude | all retries failed for coin_4dQpm1mITis_step_009
+00:30:07 | INFO    | runner | [step_query 2/99] coin_Xi8QdMOUnXU_step_001
+00:30:08 | WARNING | model.claude | attempt 1/3 failed for coin_Xi8QdMOUnXU_step_001: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcM4XR64Uu1WQLmcZsULW'}
+00:30:14 | WARNING | model.claude | attempt 2/3 failed for coin_Xi8QdMOUnXU_step_001: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcM4XpA8mXtEQsxaNyqsW'}
+00:30:19 | WARNING | model.claude | attempt 3/3 failed for coin_Xi8QdMOUnXU_step_001: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcM4YDyrSQNnPJeJVJvx8'}
+00:30:19 | ERROR   | model.claude | all retries failed for coin_Xi8QdMOUnXU_step_001
+00:30:19 | INFO    | runner | [step_query 3/99] coin_Xi8QdMOUnXU_step_005
+00:30:20 | WARNING | model.claude | attempt 1/3 failed for coin_Xi8QdMOUnXU_step_005: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcM4YKWEnPHtP27f5Cwst'}
+00:30:26 | WARNING | model.claude | attempt 2/3 failed for coin_Xi8QdMOUnXU_step_005: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcM4YimiYnoPzNx5Zivsx'}
+00:30:31 | WARNING | model.claude | attempt 3/3 failed for coin_Xi8QdMOUnXU_step_005: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcM4Z7f8GEEWWL65wW6Vo'}
+00:30:31 | ERROR   | model.claude | all retries failed for coin_Xi8QdMOUnXU_step_005
+00:30:31 | INFO    | runner | [step_query 4/99] coin_plqx50x8ft4_step_000
+00:30:32 | WARNING | model.claude | attempt 1/3 failed for coin_plqx50x8ft4_step_000: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcM4ZCv8v2ocsMCoYwXAA'}
+00:30:38 | WARNING | model.claude | attempt 2/3 failed for coin_plqx50x8ft4_step_000: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CcM4Zbo3XtYD1ZJWhDD97'}
+01:38:30 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+01:38:30 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+01:38:30 | INFO    | coin | loaded 0 videos (subset=testing, seed-stable sample)
+01:38:30 | INFO    | coin | loaded 0 videos (subset=training, seed-stable sample)
+01:38:30 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+01:38:30 | WARNING | coin | missing <pytest-tmp>/pytest-9/test_missing_file0/annotations/COIN.json
+01:38:30 | INFO    | coin | loaded 0 videos (subset=testing, seed-stable sample)
+01:38:30 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+01:38:30 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+01:38:30 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+01:38:30 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+01:38:30 | INFO    | coin | loaded 4 videos (subset=testing, seed-stable sample)
+01:38:30 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+01:38:30 | INFO    | coin | loaded 8 videos (subset=testing, seed-stable sample)
+01:38:30 | INFO    | coin | loaded 3/3 frozen videos (subset=testing)
+01:38:30 | WARNING | coin | 1 frozen vids not found on disk (skipped): ['vid999']
+01:38:30 | INFO    | coin | loaded 1/2 frozen videos (subset=testing)
+01:38:30 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+01:38:30 | INFO    | coin | loaded 3/3 frozen videos (subset=testing)
+01:38:30 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+01:38:30 | INFO    | coin | generated 9 step_query items
+01:38:30 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+01:38:30 | INFO    | coin | generated 3 step_query items
+01:38:30 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+01:38:30 | INFO    | coin | generated 3 step_query items
+01:38:30 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+01:38:30 | INFO    | coin | generated 3 step_query items
+01:38:30 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+01:38:30 | INFO    | coin | generated 3 step_query items
+01:38:30 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+01:38:30 | INFO    | coin | generated 3 step_query items
+01:38:30 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+01:38:30 | INFO    | coin | generated 3 step_query items
+01:38:30 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+01:38:30 | INFO    | coin | generated 3 step_query items
+01:38:30 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+01:38:30 | INFO    | coin | generated 2 sequence_query items
+01:38:30 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+01:38:30 | INFO    | coin | generated 1 sequence_query items
+01:38:30 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+01:38:30 | INFO    | coin | generated 1 sequence_query items
+01:38:30 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+01:38:30 | INFO    | coin | generated 1 sequence_query items
+01:38:30 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+01:38:30 | INFO    | coin | generated 1 sequence_query items
+01:38:30 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+01:38:30 | INFO    | coin | generated 3 step_query items
+01:38:30 | INFO    | coin | generated 3 frame_ablation items
+01:38:30 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+01:38:30 | INFO    | coin | generated 3 step_query items
+01:38:30 | INFO    | coin | generated 3 frame_ablation items
+01:38:30 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+01:38:30 | INFO    | coin | generated 3 step_query items
+01:38:30 | INFO    | coin | generated 3 frame_ablation items
+01:38:30 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+01:38:30 | INFO    | coin | generated 6 step_query items
+01:38:30 | INFO    | coin | generated 2 sequence_query items
+01:38:30 | INFO    | coin | generated 6 step_query items
+01:38:30 | INFO    | coin | generated 6 frame_ablation items
+01:38:30 | INFO    | coin | generated 2 position_swap_query items
+01:38:30 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+01:38:30 | INFO    | coin | generated 2 position_swap_query items
+01:38:30 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+01:38:30 | INFO    | coin | generated 1 position_swap_query items
+01:38:30 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+01:38:30 | INFO    | coin | generated 1 position_swap_query items
+01:38:30 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+01:38:30 | INFO    | coin | generated 1 position_swap_query items
+01:38:30 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+01:38:30 | INFO    | coin | generated 1 position_swap_query items
+01:38:30 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+01:38:30 | INFO    | coin | generated 1 position_swap_query items
+01:38:30 | INFO    | metrics | [eval] test — acc=1.000 f1=1.000
+01:38:30 | INFO    | metrics | [eval] test — acc=0.500 f1=0.500
+01:38:30 | INFO    | metrics | [eval] test — acc=1.000 f1=1.000
+01:38:30 | INFO    | metrics | [eval] test — acc=1.000 f1=1.000
+01:38:30 | INFO    | metrics | [eval] test — acc=0.833 f1=0.733
+01:38:30 | INFO    | metrics | [eval] test — acc=0.833 f1=0.733
+01:38:30 | INFO    | results_saver | finalised <pytest-tmp>/pytest-9/test_writes_metrics_and_table0/claude_step_query (n_new=2, n_total=2, n_error=0)
+01:38:30 | INFO    | results_saver | finalised <pytest-tmp>/pytest-9/test_table_reflects_full_accum0/claude_step_query (n_new=1, n_total=1, n_error=0)
+01:38:30 | INFO    | results_saver | finalised <pytest-tmp>/pytest-9/test_table_reflects_full_accum0/claude_step_query (n_new=1, n_total=2, n_error=0)
+01:38:30 | INFO    | results_saver | finalised <pytest-tmp>/pytest-9/test_runs_log_appends_one_line0/claude_step_query (n_new=1, n_total=1, n_error=0)
+01:38:30 | INFO    | results_saver | finalised <pytest-tmp>/pytest-9/test_runs_log_appends_one_line0/claude_step_query (n_new=1, n_total=2, n_error=0)
+01:38:30 | WARNING | video_processor | mask_middle: n=10 >= total=5; capping
+01:53:41 | INFO    | coin | loaded 253 videos (subset=testing, seed-stable sample)
+01:53:45 | INFO    | analyse_dataset | rendering example from Nt7orl1bwK8 (MakeCookie, 214s, 10 steps)
+01:53:45 | INFO    | analyse_dataset | target step: [73.0-122.0] 'shape cookie' (dur=49.0s)
+01:53:47 | INFO    | analyse_dataset | masked_step: masked_range=[85.25, 109.75] dur=24.5s n_masked=3
+01:53:47 | INFO    | analyse_dataset | saved -> outputs/analysis/coin_20260624_015341/example_Nt7orl1bwK8_masked_step.jpg
+01:53:47 | INFO    | analyse_dataset | masked_window: masked_range=[94.78, 119.28] dur=24.5s n_masked=3
+01:53:47 | INFO    | analyse_dataset | saved -> outputs/analysis/coin_20260624_015341/example_Nt7orl1bwK8_masked_window.jpg
+01:53:47 | INFO    | analyse_dataset | all output written to outputs/analysis/coin_20260624_015341
+02:52:38 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+02:52:38 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+02:52:38 | INFO    | coin | loaded 0 videos (subset=testing, seed-stable sample)
+02:52:38 | INFO    | coin | loaded 0 videos (subset=training, seed-stable sample)
+02:52:38 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+02:52:38 | WARNING | coin | missing <pytest-tmp>/pytest-10/test_missing_file0/annotations/COIN.json
+02:52:38 | INFO    | coin | loaded 0 videos (subset=testing, seed-stable sample)
+02:52:38 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+02:52:38 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+02:52:38 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+02:52:38 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+02:52:38 | INFO    | coin | loaded 4 videos (subset=testing, seed-stable sample)
+02:52:38 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+02:52:38 | INFO    | coin | loaded 8 videos (subset=testing, seed-stable sample)
+02:52:38 | INFO    | coin | loaded 3/3 frozen videos (subset=testing)
+02:52:38 | WARNING | coin | 1 frozen vids not found on disk (skipped): ['vid999']
+02:52:38 | INFO    | coin | loaded 1/2 frozen videos (subset=testing)
+02:52:38 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+02:52:38 | INFO    | coin | loaded 3/3 frozen videos (subset=testing)
+02:52:38 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+02:52:38 | INFO    | coin | generated 9 step_query items
+02:52:38 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+02:52:38 | INFO    | coin | generated 3 step_query items
+02:52:38 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+02:52:38 | INFO    | coin | generated 3 step_query items
+02:52:38 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+02:52:38 | INFO    | coin | generated 3 step_query items
+02:52:38 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+02:52:38 | INFO    | coin | generated 3 step_query items
+02:52:38 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+02:52:38 | INFO    | coin | generated 3 step_query items
+02:52:38 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+02:52:38 | INFO    | coin | generated 3 step_query items
+02:52:38 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+02:52:38 | INFO    | coin | generated 3 step_query items
+02:52:38 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+02:52:38 | INFO    | coin | generated 2 sequence_query items
+02:52:38 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+02:52:38 | INFO    | coin | generated 1 sequence_query items
+02:52:38 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+02:52:38 | INFO    | coin | generated 1 sequence_query items
+02:52:38 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+02:52:38 | INFO    | coin | generated 1 sequence_query items
+02:52:38 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+02:52:38 | INFO    | coin | generated 1 sequence_query items
+02:52:38 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+02:52:38 | INFO    | coin | generated 3 step_query items
+02:52:38 | INFO    | coin | generated 3 frame_ablation items
+02:52:38 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+02:52:38 | INFO    | coin | generated 3 step_query items
+02:52:38 | INFO    | coin | generated 3 frame_ablation items
+02:52:38 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+02:52:38 | INFO    | coin | generated 3 step_query items
+02:52:38 | INFO    | coin | generated 3 frame_ablation items
+02:52:38 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+02:52:38 | INFO    | coin | generated 6 step_query items
+02:52:38 | INFO    | coin | generated 2 sequence_query items
+02:52:38 | INFO    | coin | generated 6 step_query items
+02:52:38 | INFO    | coin | generated 6 frame_ablation items
+02:52:38 | INFO    | coin | generated 2 position_swap_query items
+02:52:38 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+02:52:38 | INFO    | coin | generated 2 position_swap_query items
+02:52:38 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+02:52:38 | INFO    | coin | generated 1 position_swap_query items
+02:52:38 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+02:52:38 | INFO    | coin | generated 1 position_swap_query items
+02:52:38 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+02:52:38 | INFO    | coin | generated 1 position_swap_query items
+02:52:38 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+02:52:38 | INFO    | coin | generated 1 position_swap_query items
+02:52:38 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+02:52:38 | INFO    | coin | generated 1 position_swap_query items
+02:52:38 | INFO    | metrics | [eval] test — acc=1.000 f1=1.000
+02:52:38 | INFO    | metrics | [eval] test — acc=0.500 f1=0.500
+02:52:38 | INFO    | metrics | [eval] test — acc=1.000 f1=1.000
+02:52:38 | INFO    | metrics | [eval] test — acc=1.000 f1=1.000
+02:52:38 | INFO    | metrics | [eval] test — acc=0.833 f1=0.733
+02:52:38 | INFO    | metrics | [eval] test — acc=0.833 f1=0.733
+02:52:38 | INFO    | results_saver | finalised <pytest-tmp>/pytest-10/test_writes_metrics_and_table0/claude_step_query (n_new=2, n_total=2, n_error=0)
+02:52:38 | INFO    | results_saver | finalised <pytest-tmp>/pytest-10/test_table_reflects_full_accum0/claude_step_query (n_new=1, n_total=1, n_error=0)
+02:52:38 | INFO    | results_saver | finalised <pytest-tmp>/pytest-10/test_table_reflects_full_accum0/claude_step_query (n_new=1, n_total=2, n_error=0)
+02:52:38 | INFO    | results_saver | finalised <pytest-tmp>/pytest-10/test_runs_log_appends_one_line0/claude_step_query (n_new=1, n_total=1, n_error=0)
+02:52:38 | INFO    | results_saver | finalised <pytest-tmp>/pytest-10/test_runs_log_appends_one_line0/claude_step_query (n_new=1, n_total=2, n_error=0)
+02:52:38 | WARNING | video_processor | mask_middle: n=10 >= total=5; capping
+02:53:02 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+02:53:02 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+02:53:02 | INFO    | coin | loaded 0 videos (subset=testing, seed-stable sample)
+02:53:02 | INFO    | coin | loaded 0 videos (subset=training, seed-stable sample)
+02:53:02 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+02:53:02 | WARNING | coin | missing <pytest-tmp>/pytest-11/test_missing_file0/annotations/COIN.json
+02:53:02 | INFO    | coin | loaded 0 videos (subset=testing, seed-stable sample)
+02:53:02 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+02:53:02 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+02:53:02 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+02:53:02 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+02:53:02 | INFO    | coin | loaded 4 videos (subset=testing, seed-stable sample)
+02:53:02 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+02:53:02 | INFO    | coin | loaded 8 videos (subset=testing, seed-stable sample)
+02:53:02 | INFO    | coin | loaded 3/3 frozen videos (subset=testing)
+02:53:02 | WARNING | coin | 1 frozen vids not found on disk (skipped): ['vid999']
+02:53:02 | INFO    | coin | loaded 1/2 frozen videos (subset=testing)
+02:53:02 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+02:53:02 | INFO    | coin | loaded 3/3 frozen videos (subset=testing)
+02:53:02 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+02:53:02 | INFO    | coin | generated 9 step_query items
+02:53:02 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+02:53:02 | INFO    | coin | generated 3 step_query items
+02:53:02 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+02:53:02 | INFO    | coin | generated 3 step_query items
+02:53:02 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+02:53:02 | INFO    | coin | generated 3 step_query items
+02:53:02 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+02:53:02 | INFO    | coin | generated 3 step_query items
+02:53:02 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+02:53:02 | INFO    | coin | generated 3 step_query items
+02:53:02 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+02:53:02 | INFO    | coin | generated 3 step_query items
+02:53:02 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+02:53:02 | INFO    | coin | generated 3 step_query items
+02:53:02 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+02:53:02 | INFO    | coin | generated 2 sequence_query items
+02:53:02 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+02:53:02 | INFO    | coin | generated 1 sequence_query items
+02:53:02 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+02:53:02 | INFO    | coin | generated 1 sequence_query items
+02:53:02 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+02:53:02 | INFO    | coin | generated 1 sequence_query items
+02:53:02 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+02:53:02 | INFO    | coin | generated 1 sequence_query items
+02:53:02 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+02:53:02 | INFO    | coin | generated 3 step_query items
+02:53:02 | INFO    | coin | generated 3 frame_ablation items
+02:53:02 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+02:53:02 | INFO    | coin | generated 3 step_query items
+02:53:02 | INFO    | coin | generated 3 frame_ablation items
+02:53:02 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+02:53:02 | INFO    | coin | generated 3 step_query items
+02:53:02 | INFO    | coin | generated 3 frame_ablation items
+02:53:02 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+02:53:02 | INFO    | coin | generated 6 step_query items
+02:53:02 | INFO    | coin | generated 2 sequence_query items
+02:53:02 | INFO    | coin | generated 6 step_query items
+02:53:02 | INFO    | coin | generated 6 frame_ablation items
+02:53:02 | INFO    | coin | generated 2 position_swap_query items
+02:53:02 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+02:53:02 | INFO    | coin | generated 2 position_swap_query items
+02:53:02 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+02:53:02 | INFO    | coin | generated 1 position_swap_query items
+02:53:02 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+02:53:02 | INFO    | coin | generated 1 position_swap_query items
+02:53:02 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+02:53:02 | INFO    | coin | generated 1 position_swap_query items
+02:53:02 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+02:53:02 | INFO    | coin | generated 1 position_swap_query items
+02:53:02 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+02:53:02 | INFO    | coin | generated 1 position_swap_query items
+02:53:02 | INFO    | metrics | [eval] test — acc=1.000 f1=1.000
+02:53:02 | INFO    | metrics | [eval] test — acc=0.500 f1=0.500
+02:53:02 | INFO    | metrics | [eval] test — acc=1.000 f1=1.000
+02:53:02 | INFO    | metrics | [eval] test — acc=1.000 f1=1.000
+02:53:02 | INFO    | metrics | [eval] test — acc=0.833 f1=0.733
+02:53:02 | INFO    | metrics | [eval] test — acc=0.833 f1=0.733
+02:53:02 | INFO    | results_saver | finalised <pytest-tmp>/pytest-11/test_writes_metrics_and_table0/claude_step_query (n_new=2, n_total=2, n_error=0)
+02:53:02 | INFO    | results_saver | finalised <pytest-tmp>/pytest-11/test_table_reflects_full_accum0/claude_step_query (n_new=1, n_total=1, n_error=0)
+02:53:02 | INFO    | results_saver | finalised <pytest-tmp>/pytest-11/test_table_reflects_full_accum0/claude_step_query (n_new=1, n_total=2, n_error=0)
+02:53:02 | INFO    | results_saver | finalised <pytest-tmp>/pytest-11/test_runs_log_appends_one_line0/claude_step_query (n_new=1, n_total=1, n_error=0)
+02:53:02 | INFO    | results_saver | finalised <pytest-tmp>/pytest-11/test_runs_log_appends_one_line0/claude_step_query (n_new=1, n_total=2, n_error=0)
+02:53:02 | WARNING | video_processor | mask_middle: n=10 >= total=5; capping

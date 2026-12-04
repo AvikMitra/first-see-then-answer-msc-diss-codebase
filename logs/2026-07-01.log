@@ -1,0 +1,27 @@
+12:01:21 | INFO    | coin | loaded 253 videos (subset=testing, seed-stable sample)
+12:01:21 | INFO    | coin | generated 3 step_query items
+12:01:21 | INFO    | coin | generated 1 sequence_query items
+12:01:21 | INFO    | coin | generated 3 step_query items
+12:01:21 | INFO    | coin | generated 3 frame_ablation items
+12:01:21 | INFO    | coin | generated 1 position_swap_query items
+12:01:28 | INFO    | video_processor | position_swap: edge step [28.0-53.0]s relocated to indices [4, 5, 6] of 12
+12:05:41 | INFO    | coin | loaded 253 videos (subset=testing, seed-stable sample)
+12:05:41 | INFO    | coin | generated 3 step_query items
+12:05:41 | INFO    | coin | generated 1 sequence_query items
+12:05:41 | INFO    | coin | generated 3 step_query items
+12:05:41 | INFO    | coin | generated 3 frame_ablation items
+12:05:41 | INFO    | coin | generated 1 position_swap_query items
+12:05:48 | INFO    | video_processor | position_swap: edge step [28.0-53.0]s relocated to indices [4, 5, 6] of 12
+12:06:58 | INFO    | coin | loaded 253 videos (subset=testing, seed-stable sample)
+12:06:58 | INFO    | coin | generated 3 step_query items
+12:06:58 | INFO    | coin | generated 1 sequence_query items
+12:06:58 | INFO    | coin | generated 3 step_query items
+12:06:58 | INFO    | coin | generated 3 frame_ablation items
+12:06:58 | INFO    | coin | generated 1 position_swap_query items
+12:07:05 | INFO    | video_processor | position_swap: edge step [28.0-53.0]s relocated to indices [4, 5, 6] of 12
+12:08:13 | INFO    | coin | loaded 253 videos (subset=testing, seed-stable sample)
+12:08:13 | INFO    | action_loader | generated 4 step_action items
+12:08:13 | INFO    | action_loader | generated 1 sequence_action items
+12:08:13 | INFO    | action_loader | generated 4 step_action items
+12:08:13 | INFO    | action_loader | generated 3 ablation_action items
+12:08:13 | INFO    | action_loader | generated 1 position_swap_action items

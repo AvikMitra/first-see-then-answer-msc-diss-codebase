@@ -1,0 +1,1 @@
+{"n_total": 659, "n_scored": 659, "n_error": 0, "n_unparsed": 0, "n_correct": 344, "accuracy": 0.5177, "phase": "eval", "model": "qwen_Qwen3-VL-4B-Instruct_cuda_novideo", "exp_type": "position_swap_action", "n": 141, "random_base": 0.25, "by_position": {"early": {"n": 141, "accuracy": 0.5177}}, "no_video": true}

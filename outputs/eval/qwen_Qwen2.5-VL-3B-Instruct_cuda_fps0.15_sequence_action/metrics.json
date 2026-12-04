@@ -1,0 +1,27 @@
+{
+  "n_total": 146,
+  "n_scored": 146,
+  "n_error": 0,
+  "n_unparsed": 0,
+  "n_correct": 70,
+  "accuracy": 0.4795,
+  "phase": "eval",
+  "model": "qwen_Qwen2.5-VL-3B-Instruct_cuda_fps0.15",
+  "exp_type": "sequence_action",
+  "n": 146,
+  "random_base": 0.5,
+  "by_position": {
+    "early": {
+      "n": 25,
+      "accuracy": 0.88
+    },
+    "middle": {
+      "n": 99,
+      "accuracy": 0.4747
+    },
+    "late": {
+      "n": 22,
+      "accuracy": 0.0455
+    }
+  }
+}

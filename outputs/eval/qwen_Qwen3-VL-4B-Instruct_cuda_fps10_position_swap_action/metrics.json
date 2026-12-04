@@ -1,0 +1,29 @@
+{
+  "n_total": 282,
+  "n_scored": 278,
+  "n_error": 4,
+  "n_unparsed": 0,
+  "n_correct": 156,
+  "accuracy": 0.5612,
+  "phase": "eval",
+  "model": "qwen_Qwen3-VL-4B-Instruct_cuda_fps10",
+  "exp_type": "position_swap_action",
+  "n": 282,
+  "random_base": 0.25,
+  "position_effect": {
+    "n_pairs": 141,
+    "flip_rate": 0.0567,
+    "true_position_acc": 0.5755,
+    "swapped_acc": 0.5468,
+    "drop": 0.0287,
+    "mcnemar": {
+      "n_pairs": 139,
+      "n_discordant": 6,
+      "a_only_correct": 5,
+      "b_only_correct": 1,
+      "chi2": 1.5,
+      "p_value": 0.2207,
+      "significant": false
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "n_total": 1000,
+  "n_scored": 1000,
+  "n_error": 0,
+  "n_unparsed": 0,
+  "n_correct": 328,
+  "accuracy": 0.328,
+  "phase": "eval",
+  "model": "qwen_Qwen3-VL-4B-Instruct_cuda_novideo",
+  "exp_type": "position_swap_query",
+  "n": 1000,
+  "random_base": 0.25,
+  "by_position": {
+    "early": {
+      "n": 1000,
+      "accuracy": 0.328
+    },
+    "middle": {
+      "n": 0,
+      "accuracy": null
+    },
+    "late": {
+      "n": 0,
+      "accuracy": null
+    }
+  },
+  "no_video": true
+}

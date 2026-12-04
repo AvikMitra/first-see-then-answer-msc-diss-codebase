@@ -1,0 +1,1 @@
+{"n_total": 564, "n_scored": 564, "n_error": 0, "n_unparsed": 0, "n_correct": 184, "accuracy": 0.3262, "phase": "eval", "model": "smolvlm_SmolVLM-Instruct_cuda_novideo", "exp_type": "position_swap_action", "n": 141, "random_base": 0.25, "by_position": {"early": {"n": 141, "accuracy": 0.3262}}, "no_video": true}

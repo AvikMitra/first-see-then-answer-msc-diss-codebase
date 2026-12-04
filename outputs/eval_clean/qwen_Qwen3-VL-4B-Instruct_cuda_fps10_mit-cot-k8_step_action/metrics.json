@@ -1,0 +1,1 @@
+{"n_total": 592, "n_scored": 546, "n_error": 8, "n_unparsed": 38, "n_correct": 229, "accuracy": 0.4194, "phase": "eval", "model": "qwen_Qwen3-VL-4B-Instruct_cuda_fps10_mit-cot-k8", "exp_type": "step_action", "n": 546, "random_base": 0.25, "by_position": {"early": {"n": 188, "accuracy": 0.4468}, "middle": {"n": 162, "accuracy": 0.3951}, "late": {"n": 196, "accuracy": 0.4133}}}

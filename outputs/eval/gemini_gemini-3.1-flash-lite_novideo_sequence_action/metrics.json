@@ -1,0 +1,28 @@
+{
+  "n_total": 250,
+  "n_scored": 250,
+  "n_error": 0,
+  "n_unparsed": 0,
+  "n_correct": 177,
+  "accuracy": 0.708,
+  "phase": "eval",
+  "model": "gemini_gemini-3.1-flash-lite_novideo",
+  "exp_type": "sequence_action",
+  "n": 250,
+  "random_base": 0.5,
+  "by_position": {
+    "early": {
+      "n": 56,
+      "accuracy": 0.6429
+    },
+    "middle": {
+      "n": 153,
+      "accuracy": 0.7255
+    },
+    "late": {
+      "n": 41,
+      "accuracy": 0.7317
+    }
+  },
+  "no_video": true
+}

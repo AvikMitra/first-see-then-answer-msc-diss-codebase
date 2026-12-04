@@ -1,0 +1,83 @@
+{
+  "n_total": 1908,
+  "n_scored": 1908,
+  "n_error": 0,
+  "n_unparsed": 0,
+  "n_correct": 513,
+  "accuracy": 0.2689,
+  "phase": "eval",
+  "model": "smolvlm_SmolVLM-Instruct_cuda",
+  "exp_type": "frame_ablation",
+  "n": 1908,
+  "random_base": 0.25,
+  "ablation": {
+    "masked_step": {
+      "n_pairs": 636,
+      "flip_rate": 0.3019,
+      "full_acc": 0.2956,
+      "masked_acc": 0.2437,
+      "drop": 0.0519,
+      "avg_masked_duration_s": 7.38,
+      "mcnemar": {
+        "n_pairs": 636,
+        "n_discordant": 105,
+        "a_only_correct": 69,
+        "b_only_correct": 36,
+        "chi2": 9.7524,
+        "p_value": 0.0018,
+        "significant": true
+      },
+      "effective": {
+        "n_pairs": 636,
+        "coverage": 1.0,
+        "flip_rate": 0.3019,
+        "full_acc": 0.2956,
+        "masked_acc": 0.2437,
+        "drop": 0.0519,
+        "mcnemar": {
+          "n_pairs": 636,
+          "n_discordant": 105,
+          "a_only_correct": 69,
+          "b_only_correct": 36,
+          "chi2": 9.7524,
+          "p_value": 0.0018,
+          "significant": true
+        }
+      }
+    },
+    "masked_window": {
+      "n_pairs": 636,
+      "flip_rate": 0.3506,
+      "full_acc": 0.2956,
+      "masked_acc": 0.2673,
+      "drop": 0.0283,
+      "avg_masked_duration_s": 7.38,
+      "mcnemar": {
+        "n_pairs": 636,
+        "n_discordant": 126,
+        "a_only_correct": 72,
+        "b_only_correct": 54,
+        "chi2": 2.2937,
+        "p_value": 0.1299,
+        "significant": false
+      },
+      "effective": {
+        "n_pairs": 636,
+        "coverage": 1.0,
+        "flip_rate": 0.3506,
+        "full_acc": 0.2956,
+        "masked_acc": 0.2673,
+        "drop": 0.0283,
+        "mcnemar": {
+          "n_pairs": 636,
+          "n_discordant": 126,
+          "a_only_correct": 72,
+          "b_only_correct": 54,
+          "chi2": 2.2937,
+          "p_value": 0.1299,
+          "significant": false
+        }
+      }
+    }
+  }
+}

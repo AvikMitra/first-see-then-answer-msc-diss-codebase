@@ -1,0 +1,9 @@
+variant,suite,frames_shown,share_removed,matched_n,matched_drop,matched_p,matched_sig
+SmolVLM-2B,action,24.0,0.1157,148,0.0135,0.7237,
+SmolVLM-2B,action-matched,12.0,0.25,365,0.0438,0.0062,**
+SmolVLM-2B,timed,12.0,0.25,636,0.0362,0.0286,*
+Qwen3-VL-4B,action,24.0,0.1159,148,0.0878,0.0036,**
+Qwen3-VL-4B,action-matched,12.0,0.25,364,0.1181,0.0,***
+Qwen3-VL-4B,timed,12.0,0.25,636,0.2736,0.0,***
+Gemini 3.1 Flash Lite,action,24.0,0.1172,133,0.0902,0.0446,*
+Gemini 3.1 Flash Lite,timed,12.0,0.25,562,0.1655,0.0,***

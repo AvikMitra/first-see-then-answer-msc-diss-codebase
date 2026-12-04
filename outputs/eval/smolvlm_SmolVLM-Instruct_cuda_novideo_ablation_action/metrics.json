@@ -1,0 +1,28 @@
+{
+  "n_total": 1520,
+  "n_scored": 1520,
+  "n_error": 0,
+  "n_unparsed": 0,
+  "n_correct": 572,
+  "accuracy": 0.3763,
+  "phase": "eval",
+  "model": "smolvlm_SmolVLM-Instruct_cuda_novideo",
+  "exp_type": "ablation_action",
+  "n": 1520,
+  "random_base": 0.25,
+  "by_position": {
+    "early": {
+      "n": 428,
+      "accuracy": 0.4486
+    },
+    "middle": {
+      "n": 568,
+      "accuracy": 0.331
+    },
+    "late": {
+      "n": 524,
+      "accuracy": 0.3664
+    }
+  },
+  "no_video": true
+}

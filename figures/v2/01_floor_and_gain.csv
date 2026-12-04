@@ -1,0 +1,27 @@
+variant,suite,task,n_shared,novideo_acc,video_acc,gain,ci_lo,ci_hi,mcnemar_p,sig,chance,fps,video_combo,novideo_combo
+SmolVLM-2B,action,step,573,0.3159,0.3124,-0.0035,-0.0434,0.0364,0.9317,,0.25,10.0,smolvlm_SmolVLM-Instruct_cuda_fps10_mit-baselinek-k8_step_action,smolvlm_SmolVLM-Instruct_cuda_novideo_step_action
+SmolVLM-2B,action,sequence,244,0.4959,0.4959,0.0,0.0,0.0,1.0,,0.5,10.0,smolvlm_SmolVLM-Instruct_cuda_fps10_sequence_action,smolvlm_SmolVLM-Instruct_cuda_novideo_sequence_action
+SmolVLM-2B,action,ablation,375,0.3787,0.4453,0.0667,0.0146,0.1188,0.0169,*,0.25,10.0,smolvlm_SmolVLM-Instruct_cuda_fps10_ablation_action,smolvlm_SmolVLM-Instruct_cuda_novideo_ablation_action
+SmolVLM-2B,action,pos-swap,139,0.3165,0.4676,0.1511,0.0644,0.2378,0.0018,**,0.25,10.0,smolvlm_SmolVLM-Instruct_cuda_fps10_position_swap_action,smolvlm_SmolVLM-Instruct_cuda_novideo_position_swap_action
+SmolVLM-2B,action-matched,ablation,365,0.3781,0.463,0.0849,0.0356,0.1343,0.0013,**,0.25,,smolvlm_SmolVLM-Instruct_cuda_matched_ablation_action,smolvlm_SmolVLM-Instruct_cuda_matched_novideo_ablation_action
+SmolVLM-2B,timed,step,614,0.259,0.2932,0.0342,-0.0072,0.0756,0.1239,,0.25,,smolvlm_SmolVLM-Instruct_cuda_step_query,smolvlm_SmolVLM-Instruct_cuda_novideo_step_query
+SmolVLM-2B,timed,sequence,234,0.4573,0.4573,0.0,0.0,0.0,1.0,,0.5,,smolvlm_SmolVLM-Instruct_cuda_sequence_query,smolvlm_SmolVLM-Instruct_cuda_novideo_sequence_query
+SmolVLM-2B,timed,ablation,628,0.2357,0.293,0.0573,0.0104,0.1042,0.0205,*,0.25,,smolvlm_SmolVLM-Instruct_cuda_frame_ablation,smolvlm_SmolVLM-Instruct_cuda_novideo_frame_ablation
+SmolVLM-2B,timed,pos-swap,243,0.2551,0.2551,0.0,-0.0675,0.0675,0.9049,,0.25,,smolvlm_SmolVLM-Instruct_cuda_position_swap_query,smolvlm_SmolVLM-Instruct_cuda_novideo_position_swap_query
+Qwen3-VL-4B,action,step,573,0.2565,0.3037,0.0471,0.0076,0.0867,0.0252,*,0.25,10.0,qwen_Qwen3-VL-4B-Instruct_cuda_fps10_mit-baselinek-k8_step_action,qwen_Qwen3-VL-4B-Instruct_cuda_novideo_step_action
+Qwen3-VL-4B,action,sequence,244,0.5656,0.6557,0.0902,0.014,0.1664,0.0286,*,0.5,10.0,qwen_Qwen3-VL-4B-Instruct_cuda_fps10_sequence_action,qwen_Qwen3-VL-4B-Instruct_cuda_novideo_sequence_action
+Qwen3-VL-4B,action,ablation,375,0.4267,0.4747,0.048,-0.0046,0.1006,0.0923,,0.25,10.0,qwen_Qwen3-VL-4B-Instruct_cuda_fps10_ablation_action,qwen_Qwen3-VL-4B-Instruct_cuda_novideo_ablation_action
+Qwen3-VL-4B,action,pos-swap,139,0.5252,0.5755,0.0504,-0.0395,0.1403,0.3487,,0.25,10.0,qwen_Qwen3-VL-4B-Instruct_cuda_fps10_position_swap_action,qwen_Qwen3-VL-4B-Instruct_cuda_novideo_position_swap_action
+Qwen3-VL-4B,action-matched,ablation,365,0.3973,0.4959,0.0986,0.0437,0.1535,0.0008,***,0.25,,qwen_Qwen3-VL-4B-Instruct_cuda_matched_ablation_action,qwen_Qwen3-VL-4B-Instruct_cuda_matched_novideo_ablation_action
+Qwen3-VL-4B,timed,step,626,0.2987,0.5319,0.2332,0.1847,0.2817,0.0,***,0.25,,qwen_Qwen3-VL-4B-Instruct_cuda_step_query,qwen_Qwen3-VL-4B-Instruct_cuda_novideo_step_query
+Qwen3-VL-4B,timed,sequence,234,0.5513,0.6368,0.0855,0.0336,0.1373,0.0027,**,0.5,,qwen_Qwen3-VL-4B-Instruct_cuda_sequence_query,qwen_Qwen3-VL-4B-Instruct_cuda_novideo_sequence_query
+Qwen3-VL-4B,timed,ablation,636,0.3113,0.5362,0.2248,0.1751,0.2746,0.0,***,0.25,,qwen_Qwen3-VL-4B-Instruct_cuda_frame_ablation,qwen_Qwen3-VL-4B-Instruct_cuda_novideo_frame_ablation
+Qwen3-VL-4B,timed,pos-swap,246,0.3293,0.5122,0.1829,0.107,0.2588,0.0,***,0.25,,qwen_Qwen3-VL-4B-Instruct_cuda_position_swap_query,qwen_Qwen3-VL-4B-Instruct_cuda_novideo_position_swap_query
+Gemini 3.1 Flash Lite,action,step,533,0.5216,0.5516,0.03,-0.0158,0.0759,0.2298,,0.25,10.0,gemini_gemini-3.1-flash-lite_fps10_step_action,gemini_gemini-3.1-flash-lite_novideo_step_action
+Gemini 3.1 Flash Lite,action,sequence,241,0.7012,0.7261,0.0249,-0.0314,0.0812,0.4705,,0.5,10.0,gemini_gemini-3.1-flash-lite_fps10_sequence_action,gemini_gemini-3.1-flash-lite_novideo_sequence_action
+Gemini 3.1 Flash Lite,action,ablation,356,0.5534,0.5421,-0.0112,-0.0646,0.0421,0.757,,0.25,10.0,gemini_gemini-3.1-flash-lite_fps10_ablation_action,gemini_gemini-3.1-flash-lite_novideo_ablation_action
+Gemini 3.1 Flash Lite,action,pos-swap,128,0.6797,0.6016,-0.0781,-0.169,0.0127,0.1336,,0.25,10.0,gemini_gemini-3.1-flash-lite_fps10_position_swap_action,gemini_gemini-3.1-flash-lite_novideo_position_swap_action
+Gemini 3.1 Flash Lite,timed,step,614,0.373,0.6173,0.2443,0.1972,0.2914,0.0,***,0.25,,gemini_gemini-3.1-flash-lite_step_query,gemini_gemini-3.1-flash-lite_novideo_step_query
+Gemini 3.1 Flash Lite,timed,sequence,229,0.7991,0.7467,-0.0524,-0.136,0.0312,0.2616,,0.5,,gemini_gemini-3.1-flash-lite_sequence_query,gemini_gemini-3.1-flash-lite_novideo_sequence_query
+Gemini 3.1 Flash Lite,timed,ablation,615,0.3772,0.6033,0.226,0.1781,0.2739,0.0,***,0.25,,gemini_gemini-3.1-flash-lite_frame_ablation,gemini_gemini-3.1-flash-lite_novideo_frame_ablation
+Gemini 3.1 Flash Lite,timed,pos-swap,240,0.3375,0.6542,0.3167,0.235,0.3983,0.0,***,0.25,,gemini_gemini-3.1-flash-lite_position_swap_query,gemini_gemini-3.1-flash-lite_novideo_position_swap_query

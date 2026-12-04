@@ -1,0 +1,183 @@
+11:50:52 | INFO    | metrics | [eval] claude_claude-sonnet-4-6_fps10/sequence_action acc=0.6667 (scored 3/3, 0 err, 0 unparsed)
+11:50:52 | INFO    | metrics | [eval] claude_claude-sonnet-4-6_fps10/sequence_action acc=0.6667 (scored 3/3, 0 err, 0 unparsed)
+11:50:52 | INFO    | metrics | [eval] claude_claude-sonnet-4-6_fps10/step_action acc=n/a (scored 0/11, 10 err, 1 unparsed)
+11:50:52 | INFO    | metrics | [eval] claude_claude-sonnet-4-6_fps10/step_action acc=n/a (scored 0/11, 10 err, 1 unparsed)
+11:50:52 | INFO    | metrics | [eval] claude_claude-sonnet-4-6/step_query acc=0.5909 (scored 22/36, 6 err, 8 unparsed)
+11:50:52 | INFO    | metrics | [eval] claude_claude-sonnet-4-6/step_query acc=0.5909 (scored 22/36, 6 err, 8 unparsed)
+11:50:53 | INFO    | metrics | [eval] gemini_gemini-3.1-flash-lite_fps10/ablation_action acc=0.5161 (scored 1056/1140, 18 err, 66 unparsed)
+11:50:53 | INFO    | metrics | [eval] gemini_gemini-3.1-flash-lite_fps10/ablation_action acc=0.5161 (scored 1056/1140, 18 err, 66 unparsed)
+11:50:53 | INFO    | metrics | [eval] gemini_gemini-3.1-flash-lite_fps10/position_swap_action acc=0.6206 (scored 253/282, 4 err, 25 unparsed)
+11:50:53 | INFO    | metrics | [eval] gemini_gemini-3.1-flash-lite_fps10/position_swap_action acc=0.6206 (scored 253/282, 4 err, 25 unparsed)
+11:50:53 | INFO    | metrics | [eval] gemini_gemini-3.1-flash-lite_fps10/sequence_action acc=0.7323 (scored 254/260, 3 err, 3 unparsed)
+11:50:53 | INFO    | metrics | [eval] gemini_gemini-3.1-flash-lite_fps10/sequence_action acc=0.7323 (scored 254/260, 3 err, 3 unparsed)
+11:50:53 | INFO    | metrics | [eval] gemini_gemini-3.1-flash-lite_fps10/step_action acc=0.5506 (scored 543/592, 8 err, 41 unparsed)
+11:50:53 | INFO    | metrics | [eval] gemini_gemini-3.1-flash-lite_fps10/step_action acc=0.5506 (scored 543/592, 8 err, 41 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen2.5-VL-3B-Instruct_cuda_fps0.15/ablation_action acc=0.4043 (scored 423/423, 0 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen2.5-VL-3B-Instruct_cuda_fps0.15/ablation_action acc=0.4043 (scored 423/423, 0 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen2.5-VL-3B-Instruct_cuda_fps0.15/position_swap_action acc=0.5849 (scored 106/106, 0 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen2.5-VL-3B-Instruct_cuda_fps0.15/position_swap_action acc=0.5849 (scored 106/106, 0 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen2.5-VL-3B-Instruct_cuda_fps0.15/sequence_action acc=0.4795 (scored 146/146, 0 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen2.5-VL-3B-Instruct_cuda_fps0.15/sequence_action acc=0.4795 (scored 146/146, 0 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen2.5-VL-3B-Instruct_cuda_fps0.15/step_action acc=0.2675 (scored 228/228, 0 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen2.5-VL-3B-Instruct_cuda_fps0.15/step_action acc=0.2675 (scored 228/228, 0 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen2.5-VL-3B-Instruct_cuda_fps0.2/step_action acc=n/a (scored 0/0, 0 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen2.5-VL-3B-Instruct_cuda_fps0.2/step_action acc=n/a (scored 0/0, 0 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen2.5-VL-3B-Instruct_cuda_fps10/ablation_action acc=0.376 (scored 1125/1143, 18 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen2.5-VL-3B-Instruct_cuda_fps10/ablation_action acc=0.376 (scored 1125/1143, 18 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen2.5-VL-3B-Instruct_cuda_fps10/position_swap_action acc=0.6007 (scored 278/282, 4 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen2.5-VL-3B-Instruct_cuda_fps10/position_swap_action acc=0.6007 (scored 278/282, 4 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen2.5-VL-3B-Instruct_cuda_fps10/sequence_action acc=0.5192 (scored 339/342, 3 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen2.5-VL-3B-Instruct_cuda_fps10/sequence_action acc=0.5192 (scored 339/342, 3 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen2.5-VL-3B-Instruct_cuda_fps10/step_action acc=0.2466 (scored 584/592, 8 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen2.5-VL-3B-Instruct_cuda_fps10/step_action acc=0.2466 (scored 584/592, 8 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen2.5-VL-3B-Instruct_cuda/frame_ablation acc=0.3506 (scored 1908/1908, 0 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen2.5-VL-3B-Instruct_cuda/frame_ablation acc=0.3506 (scored 1908/1908, 0 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen2.5-VL-3B-Instruct_cuda/position_swap_query acc=0.4675 (scored 492/492, 0 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen2.5-VL-3B-Instruct_cuda/position_swap_query acc=0.4675 (scored 492/492, 0 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen2.5-VL-3B-Instruct_cuda/sequence_query acc=0.6154 (scored 273/276, 3 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen2.5-VL-3B-Instruct_cuda/sequence_query acc=0.6154 (scored 273/276, 3 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen2.5-VL-3B-Instruct_cuda/step_query acc=0.4167 (scored 636/636, 0 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen2.5-VL-3B-Instruct_cuda/step_query acc=0.4167 (scored 636/636, 0 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen3-VL-4B-Instruct_cuda_fps10/ablation_action acc=0.4573 (scored 1124/1142, 18 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen3-VL-4B-Instruct_cuda_fps10/ablation_action acc=0.4573 (scored 1124/1142, 18 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen3-VL-4B-Instruct_cuda_fps10/position_swap_action acc=0.5612 (scored 278/282, 4 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen3-VL-4B-Instruct_cuda_fps10/position_swap_action acc=0.5612 (scored 278/282, 4 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen3-VL-4B-Instruct_cuda_fps10/sequence_action acc=0.6599 (scored 247/250, 3 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen3-VL-4B-Instruct_cuda_fps10/sequence_action acc=0.6599 (scored 247/250, 3 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen3-VL-4B-Instruct_cuda_fps10/step_action acc=0.3724 (scored 580/592, 12 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen3-VL-4B-Instruct_cuda_fps10/step_action acc=0.3724 (scored 580/592, 12 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen3-VL-4B-Instruct_cuda/frame_ablation acc=0.3919 (scored 1906/1908, 0 err, 2 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen3-VL-4B-Instruct_cuda/frame_ablation acc=0.3919 (scored 1906/1908, 0 err, 2 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen3-VL-4B-Instruct_cuda/position_swap_query acc=0.5163 (scored 492/492, 0 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen3-VL-4B-Instruct_cuda/position_swap_query acc=0.5163 (scored 492/492, 0 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen3-VL-4B-Instruct_cuda/sequence_query acc=0.6398 (scored 236/239, 3 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen3-VL-4B-Instruct_cuda/sequence_query acc=0.6398 (scored 236/239, 3 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen3-VL-4B-Instruct_cuda/step_query acc=0.5299 (scored 636/636, 0 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] qwen_Qwen3-VL-4B-Instruct_cuda/step_query acc=0.5299 (scored 636/636, 0 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] smolvlm_SmolVLM-Instruct_cuda_fps0.15/ablation_action acc=0.4752 (scored 423/423, 0 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] smolvlm_SmolVLM-Instruct_cuda_fps0.15/ablation_action acc=0.4752 (scored 423/423, 0 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] smolvlm_SmolVLM-Instruct_cuda_fps0.15/position_swap_action acc=0.4528 (scored 106/106, 0 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] smolvlm_SmolVLM-Instruct_cuda_fps0.15/position_swap_action acc=0.4528 (scored 106/106, 0 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] smolvlm_SmolVLM-Instruct_cuda_fps0.15/sequence_action acc=0.4795 (scored 146/146, 0 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] smolvlm_SmolVLM-Instruct_cuda_fps0.15/sequence_action acc=0.4795 (scored 146/146, 0 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] smolvlm_SmolVLM-Instruct_cuda_fps0.15/step_action acc=0.3114 (scored 228/228, 0 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] smolvlm_SmolVLM-Instruct_cuda_fps0.15/step_action acc=0.3114 (scored 228/228, 0 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] smolvlm_SmolVLM-Instruct_cuda_fps10/ablation_action acc=0.4444 (scored 1125/1143, 18 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] smolvlm_SmolVLM-Instruct_cuda_fps10/ablation_action acc=0.4444 (scored 1125/1143, 18 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] smolvlm_SmolVLM-Instruct_cuda_fps10/position_swap_action acc=0.4712 (scored 278/282, 4 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] smolvlm_SmolVLM-Instruct_cuda_fps10/position_swap_action acc=0.4712 (scored 278/282, 4 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] smolvlm_SmolVLM-Instruct_cuda_fps10/sequence_action acc=0.4779 (scored 339/342, 3 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] smolvlm_SmolVLM-Instruct_cuda_fps10/sequence_action acc=0.4779 (scored 339/342, 3 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] smolvlm_SmolVLM-Instruct_cuda_fps10/step_action acc=0.3014 (scored 584/592, 8 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] smolvlm_SmolVLM-Instruct_cuda_fps10/step_action acc=0.3014 (scored 584/592, 8 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] smolvlm_SmolVLM-Instruct_cuda/frame_ablation acc=0.2689 (scored 1908/1908, 0 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] smolvlm_SmolVLM-Instruct_cuda/frame_ablation acc=0.2689 (scored 1908/1908, 0 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] smolvlm_SmolVLM-Instruct_cuda/position_swap_query acc=0.2602 (scored 492/492, 0 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] smolvlm_SmolVLM-Instruct_cuda/position_swap_query acc=0.2602 (scored 492/492, 0 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] smolvlm_SmolVLM-Instruct_cuda/sequence_query acc=0.4505 (scored 273/276, 3 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] smolvlm_SmolVLM-Instruct_cuda/sequence_query acc=0.4505 (scored 273/276, 3 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] smolvlm_SmolVLM-Instruct_cuda/step_query acc=0.2972 (scored 636/636, 0 err, 0 unparsed)
+11:50:53 | INFO    | metrics | [eval] smolvlm_SmolVLM-Instruct_cuda/step_query acc=0.2972 (scored 636/636, 0 err, 0 unparsed)
+12:32:30 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | action_loader | generated 8 step_action items
+12:32:30 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | action_loader | generated 8 step_action items
+12:32:30 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | action_loader | generated 8 step_action items
+12:32:30 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | action_loader | generated 8 step_action items
+12:32:30 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | action_loader | generated 8 step_action items
+12:32:30 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | action_loader | generated 2 sequence_action items
+12:32:30 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | action_loader | generated 2 sequence_action items
+12:32:30 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | action_loader | generated 8 step_action items
+12:32:30 | INFO    | action_loader | generated 6 ablation_action items
+12:32:30 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | action_loader | generated 2 position_swap_action items
+12:32:30 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | coin | loaded 0 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | coin | loaded 0 videos (subset=training, seed-stable sample)
+12:32:30 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+12:32:30 | WARNING | coin | missing <pytest-tmp>/pytest-1/test_missing_file0/annotations/COIN.json
+12:32:30 | INFO    | coin | loaded 0 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | coin | loaded 4 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | coin | loaded 5 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | coin | loaded 8 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | coin | loaded 3/3 frozen videos (subset=testing)
+12:32:30 | WARNING | coin | 1 frozen vids not found on disk (skipped): ['vid999']
+12:32:30 | INFO    | coin | loaded 1/2 frozen videos (subset=testing)
+12:32:30 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | coin | loaded 3/3 frozen videos (subset=testing)
+12:32:30 | INFO    | coin | loaded 3 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | coin | generated 9 step_query items
+12:32:30 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | coin | generated 3 step_query items
+12:32:30 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | coin | generated 3 step_query items
+12:32:30 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | coin | generated 3 step_query items
+12:32:30 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | coin | generated 3 step_query items
+12:32:30 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | coin | generated 3 step_query items
+12:32:30 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | coin | generated 3 step_query items
+12:32:30 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | coin | generated 3 step_query items
+12:32:30 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | coin | generated 2 sequence_query items
+12:32:30 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | coin | generated 1 sequence_query items
+12:32:30 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | coin | generated 1 sequence_query items
+12:32:30 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | coin | generated 1 sequence_query items
+12:32:30 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | coin | generated 1 sequence_query items
+12:32:30 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | coin | generated 3 step_query items
+12:32:30 | INFO    | coin | generated 3 frame_ablation items
+12:32:30 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | coin | generated 3 step_query items
+12:32:30 | INFO    | coin | generated 3 frame_ablation items
+12:32:30 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | coin | generated 3 step_query items
+12:32:30 | INFO    | coin | generated 3 frame_ablation items
+12:32:30 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | coin | generated 6 step_query items
+12:32:30 | INFO    | coin | generated 2 sequence_query items
+12:32:30 | INFO    | coin | generated 6 step_query items
+12:32:30 | INFO    | coin | generated 6 frame_ablation items
+12:32:30 | INFO    | coin | generated 2 position_swap_query items
+12:32:30 | INFO    | coin | loaded 2 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | coin | generated 2 position_swap_query items
+12:32:30 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | coin | generated 1 position_swap_query items
+12:32:30 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | coin | generated 1 position_swap_query items
+12:32:30 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | coin | generated 1 position_swap_query items
+12:32:30 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | coin | generated 1 position_swap_query items
+12:32:30 | INFO    | coin | loaded 1 videos (subset=testing, seed-stable sample)
+12:32:30 | INFO    | coin | generated 1 position_swap_query items
+12:32:30 | INFO    | metrics | [eval] test — acc=1.000 f1=1.000
+12:32:30 | INFO    | metrics | [eval] test — acc=0.500 f1=0.500
+12:32:30 | INFO    | metrics | [eval] test — acc=1.000 f1=1.000
+12:32:30 | INFO    | metrics | [eval] test — acc=1.000 f1=1.000
+12:32:30 | INFO    | metrics | [eval] test — acc=0.833 f1=0.733
+12:32:30 | INFO    | metrics | [eval] test — acc=0.833 f1=0.733
+12:32:30 | INFO    | results_saver | finalised <pytest-tmp>/pytest-1/test_writes_metrics_and_table0/claude_step_query (n_new=2, n_total=2, n_error=0)
+12:32:30 | INFO    | results_saver | finalised <pytest-tmp>/pytest-1/test_table_reflects_full_accum0/claude_step_query (n_new=1, n_total=1, n_error=0)
+12:32:30 | INFO    | results_saver | finalised <pytest-tmp>/pytest-1/test_table_reflects_full_accum0/claude_step_query (n_new=1, n_total=2, n_error=0)
+12:32:30 | INFO    | results_saver | finalised <pytest-tmp>/pytest-1/test_runs_log_appends_one_line0/claude_step_query (n_new=1, n_total=1, n_error=0)
+12:32:30 | INFO    | results_saver | finalised <pytest-tmp>/pytest-1/test_runs_log_appends_one_line0/claude_step_query (n_new=1, n_total=2, n_error=0)
+12:32:30 | WARNING | video_processor | mask_middle: n=10 >= total=5; capping
